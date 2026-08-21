@@ -1,0 +1,6332 @@
+{
+ "slug": "primera",
+ "name": "Primera",
+ "league_name": "PRIMERA PEGASOS",
+ "league_id": "017889602",
+ "built_at": "2026-12-12T17:22:22+00:00",
+ "refreshed_at": "2026-12-12T17:22:22.189524+00:00",
+ "checked_at": "2026-12-12T17:22:22.189524+00:00",
+ "refresh_ok": true,
+ "refresh_error": null,
+ "classification": [
+  {
+   "team_id": "37622426",
+   "team": "Real Cortijo F.C",
+   "position": 1,
+   "previous_position": 1,
+   "points": 884.0,
+   "week_points": 36.0,
+   "value": 823375240.0,
+   "players": 22,
+   "payments": 2,
+   "worst_week": 20.0,
+   "best_week": 84.0,
+   "relegation": false,
+   "promotion": true,
+   "squad": [
+    {
+     "player": "Dimitrievski",
+     "position": "POR",
+     "position_id": 1,
+     "value": 16259345.0,
+     "points": 103.0,
+     "average": 6.866666666666666,
+     "status": "ok",
+     "clause": 28704176.0
+    },
+    {
+     "player": "Letacek",
+     "position": "POR",
+     "position_id": 1,
+     "value": 699271.0,
+     "points": 0.0,
+     "average": 0.0,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Grimaldo",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 114907093.0,
+     "points": 129.0,
+     "average": 8.0625,
+     "status": "ok",
+     "clause": 114907093.0
+    },
+    {
+     "player": "Tenaglia",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 18971713.0,
+     "points": 68.0,
+     "average": 4.25,
+     "status": "ok",
+     "clause": 18971715.0
+    },
+    {
+     "player": "Tárrega",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 11383797.0,
+     "points": 68.0,
+     "average": 5.230769230769231,
+     "status": "ok",
+     "clause": 14972243.0
+    },
+    {
+     "player": "V. Chust",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 7208902.0,
+     "points": 66.0,
+     "average": 4.125,
+     "status": "ok",
+     "clause": 8217751.0
+    },
+    {
+     "player": "Konaté",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 41677671.0,
+     "points": 56.0,
+     "average": 4.0,
+     "status": "ok",
+     "clause": 42300279.0
+    },
+    {
+     "player": "Pedrosa",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 2585926.0,
+     "points": 56.0,
+     "average": 4.0,
+     "status": "ok",
+     "clause": 2585926.0
+    },
+    {
+     "player": "Youssef",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 723616.0,
+     "points": 30.0,
+     "average": 1.875,
+     "status": "ok",
+     "clause": 5000000.0
+    },
+    {
+     "player": "Bellingham",
+     "position": "MED",
+     "position_id": 3,
+     "value": 166050543.0,
+     "points": 141.0,
+     "average": 9.4,
+     "status": "ok",
+     "clause": 166050543.0
+    },
+    {
+     "player": "Ángel Pérez",
+     "position": "MED",
+     "position_id": 3,
+     "value": 53534651.0,
+     "points": 100.0,
+     "average": 6.666666666666667,
+     "status": "ok",
+     "clause": 53534651.0
+    },
+    {
+     "player": "Pepelu",
+     "position": "MED",
+     "position_id": 3,
+     "value": 83965652.0,
+     "points": 91.0,
+     "average": 6.066666666666666,
+     "status": "ok",
+     "clause": 83965652.0
+    },
+    {
+     "player": "Olasagasti",
+     "position": "MED",
+     "position_id": 3,
+     "value": 9488243.0,
+     "points": 72.0,
+     "average": 4.5,
+     "status": "ok",
+     "clause": 9488243.0
+    },
+    {
+     "player": "Canales",
+     "position": "MED",
+     "position_id": 3,
+     "value": 16056844.0,
+     "points": 67.0,
+     "average": 4.466666666666667,
+     "status": "ok",
+     "clause": 16056844.0
+    },
+    {
+     "player": "Iván Martín",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3671887.0,
+     "points": 43.0,
+     "average": 3.0714285714285716,
+     "status": "ok",
+     "clause": 13280330.0
+    },
+    {
+     "player": "Guridi",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1416654.0,
+     "points": 34.0,
+     "average": 2.4285714285714284,
+     "status": "ok",
+     "clause": 1461572.0
+    },
+    {
+     "player": "Gavi",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3878218.0,
+     "points": 30.0,
+     "average": 2.142857142857143,
+     "status": "ok",
+     "clause": 3878218.0
+    },
+    {
+     "player": "Torró",
+     "position": "MED",
+     "position_id": 3,
+     "value": 729442.0,
+     "points": 27.0,
+     "average": 1.8,
+     "status": "ok",
+     "clause": 4549016.0
+    },
+    {
+     "player": "Mbappé",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 181829313.0,
+     "points": 176.0,
+     "average": 11.0,
+     "status": "ok",
+     "clause": 280553274.0
+    },
+    {
+     "player": "Berenguer",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 81383450.0,
+     "points": 111.0,
+     "average": 7.4,
+     "status": "ok",
+     "clause": 81383450.0
+    },
+    {
+     "player": "T. Martínez",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 5949490.0,
+     "points": 70.0,
+     "average": 4.666666666666667,
+     "status": "ok",
+     "clause": 5949490.0
+    },
+    {
+     "player": "Oluwaseyi",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 1003519.0,
+     "points": 33.0,
+     "average": 2.2,
+     "status": "doubtful",
+     "clause": 1003519.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621151",
+   "team": "La Cerdineta",
+   "position": 2,
+   "previous_position": 2,
+   "points": 837.0,
+   "week_points": 7.0,
+   "value": 332935111.0,
+   "players": 14,
+   "payments": 3,
+   "worst_week": 7.0,
+   "best_week": 72.0,
+   "relegation": false,
+   "promotion": true,
+   "squad": [
+    {
+     "player": "Unai Simón",
+     "position": "POR",
+     "position_id": 1,
+     "value": 32329532.0,
+     "points": 120.0,
+     "average": 8.0,
+     "status": "ok",
+     "clause": 50277452.0
+    },
+    {
+     "player": "M. Dituro",
+     "position": "POR",
+     "position_id": 1,
+     "value": 14117907.0,
+     "points": 92.0,
+     "average": 5.75,
+     "status": "ok",
+     "clause": 26923423.0
+    },
+    {
+     "player": "Gerard Martín",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 42257255.0,
+     "points": 77.0,
+     "average": 4.8125,
+     "status": "ok",
+     "clause": 42475383.0
+    },
+    {
+     "player": "Cuti Romero",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 34061279.0,
+     "points": 49.0,
+     "average": 5.444444444444445,
+     "status": "ok",
+     "clause": 37598900.0
+    },
+    {
+     "player": "Gayá",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 4407029.0,
+     "points": 48.0,
+     "average": 3.4285714285714284,
+     "status": "ok",
+     "clause": 7125688.0
+    },
+    {
+     "player": "Carreira",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 4045278.0,
+     "points": 44.0,
+     "average": 2.933333333333333,
+     "status": "ok",
+     "clause": 11564325.0
+    },
+    {
+     "player": "Boyomo",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 6766713.0,
+     "points": 43.0,
+     "average": 2.8666666666666667,
+     "status": "ok",
+     "clause": 7111255.0
+    },
+    {
+     "player": "Valentini",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 782246.0,
+     "points": 30.0,
+     "average": 2.0,
+     "status": "ok",
+     "clause": 2000000.0
+    },
+    {
+     "player": "Arda Güler",
+     "position": "MED",
+     "position_id": 3,
+     "value": 157621216.0,
+     "points": 166.0,
+     "average": 10.375,
+     "status": "ok",
+     "clause": 216021022.0
+    },
+    {
+     "player": "Guido Rodríguez",
+     "position": "MED",
+     "position_id": 3,
+     "value": 8217992.0,
+     "points": 52.0,
+     "average": 4.7272727272727275,
+     "status": "ok",
+     "clause": 16321222.0
+    },
+    {
+     "player": "Williot",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1818163.0,
+     "points": 51.0,
+     "average": 3.4,
+     "status": "ok",
+     "clause": 2112111.0
+    },
+    {
+     "player": "Morcillo",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1354717.0,
+     "points": 50.0,
+     "average": 3.125,
+     "status": "ok",
+     "clause": 4874166.0
+    },
+    {
+     "player": "Pol Lozano",
+     "position": "MED",
+     "position_id": 3,
+     "value": 854866.0,
+     "points": 35.0,
+     "average": 2.3333333333333335,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Félix Correia",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 24300918.0,
+     "points": 89.0,
+     "average": 6.846153846153846,
+     "status": "ok",
+     "clause": 29921786.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621218",
+   "team": "Floperneta",
+   "position": 3,
+   "previous_position": 3,
+   "points": 805.0,
+   "week_points": 2.0,
+   "value": 406471114.0,
+   "players": 17,
+   "payments": 4,
+   "worst_week": 2.0,
+   "best_week": 87.0,
+   "relegation": false,
+   "promotion": true,
+   "squad": [
+    {
+     "player": "A. Fortuño",
+     "position": "POR",
+     "position_id": 1,
+     "value": 7793140.0,
+     "points": 82.0,
+     "average": 5.466666666666667,
+     "status": "ok",
+     "clause": 27314080.0
+    },
+    {
+     "player": "Emil Audero",
+     "position": "POR",
+     "position_id": 1,
+     "value": 4256605.0,
+     "points": 70.0,
+     "average": 5.833333333333333,
+     "status": "ok",
+     "clause": 4850000.0
+    },
+    {
+     "player": "Szczesny",
+     "position": "POR",
+     "position_id": 1,
+     "value": 730422.0,
+     "points": 1.0,
+     "average": 0.0625,
+     "status": "ok",
+     "clause": 5000541.0
+    },
+    {
+     "player": "Copete",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1555832.0,
+     "points": 35.0,
+     "average": 8.75,
+     "status": "ok",
+     "clause": 9336926.0
+    },
+    {
+     "player": "Q. Hartman",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1340690.0,
+     "points": 32.0,
+     "average": 2.1333333333333333,
+     "status": "ok",
+     "clause": 4751536.0
+    },
+    {
+     "player": "Jeremy Toljan",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 759141.0,
+     "points": 20.0,
+     "average": 1.5384615384615385,
+     "status": "injured",
+     "clause": 1338096.0
+    },
+    {
+     "player": "E. Militão",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 4057982.0,
+     "points": 4.0,
+     "average": 0.5,
+     "status": "ok",
+     "clause": 12550648.0
+    },
+    {
+     "player": "Pathé I. Ciss",
+     "position": "MED",
+     "position_id": 3,
+     "value": 12994406.0,
+     "points": 69.0,
+     "average": 4.6,
+     "status": "ok",
+     "clause": 12994406.0
+    },
+    {
+     "player": "Buchanan",
+     "position": "MED",
+     "position_id": 3,
+     "value": 10051821.0,
+     "points": 51.0,
+     "average": 3.923076923076923,
+     "status": "injured",
+     "clause": 17157707.0
+    },
+    {
+     "player": "Lemar",
+     "position": "MED",
+     "position_id": 3,
+     "value": 4594229.0,
+     "points": 50.0,
+     "average": 5.0,
+     "status": "doubtful",
+     "clause": 6207846.0
+    },
+    {
+     "player": "Peio Canales",
+     "position": "MED",
+     "position_id": 3,
+     "value": 4943269.0,
+     "points": 45.0,
+     "average": 3.4615384615384617,
+     "status": "ok",
+     "clause": 7308537.0
+    },
+    {
+     "player": "Aimar",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3405472.0,
+     "points": 36.0,
+     "average": 6.0,
+     "status": "ok",
+     "clause": 3405472.0
+    },
+    {
+     "player": "Raphinha",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 183883716.0,
+     "points": 200.0,
+     "average": 13.333333333333334,
+     "status": "ok",
+     "clause": 190982921.0
+    },
+    {
+     "player": "Budimir",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 68464597.0,
+     "points": 110.0,
+     "average": 7.333333333333333,
+     "status": "ok",
+     "clause": 72123221.0
+    },
+    {
+     "player": "Nico Williams",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 96004801.0,
+     "points": 91.0,
+     "average": 6.5,
+     "status": "ok",
+     "clause": 108598255.0
+    },
+    {
+     "player": "Iker Luque",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 900495.0,
+     "points": 26.0,
+     "average": 2.3636363636363638,
+     "status": "ok",
+     "clause": 1125252.0
+    },
+    {
+     "player": "Raba",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 734496.0,
+     "points": 25.0,
+     "average": 1.6666666666666667,
+     "status": "ok",
+     "clause": 1000000.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621306",
+   "team": "Samuel Castellanos",
+   "position": 4,
+   "previous_position": 4,
+   "points": 802.0,
+   "week_points": 15.0,
+   "value": 387582660.0,
+   "players": 14,
+   "payments": 5,
+   "worst_week": 15.0,
+   "best_week": 82.0,
+   "relegation": false,
+   "promotion": false,
+   "squad": [
+    {
+     "player": "Gulácsi",
+     "position": "POR",
+     "position_id": 1,
+     "value": 14404602.0,
+     "points": 71.0,
+     "average": 4.4375,
+     "status": "ok",
+     "clause": 27146278.0
+    },
+    {
+     "player": "Cabrera",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 30158534.0,
+     "points": 75.0,
+     "average": 6.25,
+     "status": "ok",
+     "clause": 30158534.0
+    },
+    {
+     "player": "Suazo",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 13077366.0,
+     "points": 75.0,
+     "average": 4.6875,
+     "status": "ok",
+     "clause": 13077366.0
+    },
+    {
+     "player": "H. Rincón",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 2624818.0,
+     "points": 43.0,
+     "average": 2.8666666666666667,
+     "status": "ok",
+     "clause": 3934500.0
+    },
+    {
+     "player": "V. Rosier",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 2356230.0,
+     "points": 42.0,
+     "average": 5.25,
+     "status": "ok",
+     "clause": 4989017.0
+    },
+    {
+     "player": "Johaneko",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 737623.0,
+     "points": 29.0,
+     "average": 2.0714285714285716,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Rubén García",
+     "position": "MED",
+     "position_id": 3,
+     "value": 22123176.0,
+     "points": 76.0,
+     "average": 5.066666666666666,
+     "status": "ok",
+     "clause": 23000000.0
+    },
+    {
+     "player": "Ibañez",
+     "position": "MED",
+     "position_id": 3,
+     "value": 16805551.0,
+     "points": 69.0,
+     "average": 4.3125,
+     "status": "ok",
+     "clause": 18360613.0
+    },
+    {
+     "player": "A. Rebbach",
+     "position": "MED",
+     "position_id": 3,
+     "value": 2249919.0,
+     "points": 46.0,
+     "average": 2.875,
+     "status": "ok",
+     "clause": 4000000.0
+    },
+    {
+     "player": "Isi",
+     "position": "MED",
+     "position_id": 3,
+     "value": 5577349.0,
+     "points": 40.0,
+     "average": 3.6363636363636362,
+     "status": "ok",
+     "clause": 6031868.0
+    },
+    {
+     "player": "Ramon",
+     "position": "MED",
+     "position_id": 3,
+     "value": 700491.0,
+     "points": 34.0,
+     "average": 2.2666666666666666,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Lamine Yamal",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 155286282.0,
+     "points": 200.0,
+     "average": 13.333333333333334,
+     "status": "injured",
+     "clause": 260000000.0
+    },
+    {
+     "player": "Julián Alvarez",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 97811109.0,
+     "points": 90.0,
+     "average": 7.5,
+     "status": "injured",
+     "clause": 106924912.0
+    },
+    {
+     "player": "De Frutos",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 23669610.0,
+     "points": 77.0,
+     "average": 5.5,
+     "status": "ok",
+     "clause": 29156854.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621655",
+   "team": "Los 11 de Riquelme",
+   "position": 5,
+   "previous_position": 6,
+   "points": 705.0,
+   "week_points": 13.0,
+   "value": 345303207.0,
+   "players": 16,
+   "payments": 9,
+   "worst_week": 13.0,
+   "best_week": 72.0,
+   "relegation": false,
+   "promotion": false,
+   "squad": [
+    {
+     "player": "Remiro",
+     "position": "POR",
+     "position_id": 1,
+     "value": 13377022.0,
+     "points": 65.0,
+     "average": 4.0625,
+     "status": "ok",
+     "clause": 38416745.0
+    },
+    {
+     "player": "Kike Salas",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 56162792.0,
+     "points": 92.0,
+     "average": 6.571428571428571,
+     "status": "ok",
+     "clause": 60826138.0
+    },
+    {
+     "player": "Laporte",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 32848204.0,
+     "points": 88.0,
+     "average": 6.285714285714286,
+     "status": "ok",
+     "clause": 35053849.0
+    },
+    {
+     "player": "Eric",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 44084421.0,
+     "points": 71.0,
+     "average": 5.071428571428571,
+     "status": "ok",
+     "clause": 44084421.0
+    },
+    {
+     "player": "Cubarsí",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 50091033.0,
+     "points": 64.0,
+     "average": 4.0,
+     "status": "ok",
+     "clause": 52306822.0
+    },
+    {
+     "player": "Jon Martin",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 17859495.0,
+     "points": 49.0,
+     "average": 3.2666666666666666,
+     "status": "ok",
+     "clause": 30656768.0
+    },
+    {
+     "player": "Jorge Salinas",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 2090356.0,
+     "points": 38.0,
+     "average": 2.7142857142857144,
+     "status": "ok",
+     "clause": 2217731.0
+    },
+    {
+     "player": "Diego Rico",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 790877.0,
+     "points": 19.0,
+     "average": 1.2666666666666666,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Herrando",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 727745.0,
+     "points": 19.0,
+     "average": 3.1666666666666665,
+     "status": "ok",
+     "clause": 1852922.0
+    },
+    {
+     "player": "Camavinga",
+     "position": "MED",
+     "position_id": 3,
+     "value": 7864338.0,
+     "points": 54.0,
+     "average": 3.375,
+     "status": "ok",
+     "clause": 7864338.0
+    },
+    {
+     "player": "Requena",
+     "position": "MED",
+     "position_id": 3,
+     "value": 946085.0,
+     "points": 45.0,
+     "average": 3.2142857142857144,
+     "status": "suspended",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Óscar Valentín",
+     "position": "MED",
+     "position_id": 3,
+     "value": 899586.0,
+     "points": 38.0,
+     "average": 2.7142857142857144,
+     "status": "ok",
+     "clause": 7715978.0
+    },
+    {
+     "player": "Johnny",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3241592.0,
+     "points": 37.0,
+     "average": 2.8461538461538463,
+     "status": "ok",
+     "clause": 10995632.0
+    },
+    {
+     "player": "Iñigo",
+     "position": "MED",
+     "position_id": 3,
+     "value": 699705.0,
+     "points": 6.0,
+     "average": 0.4,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Oyarzabal",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 53395962.0,
+     "points": 81.0,
+     "average": 5.4,
+     "status": "ok",
+     "clause": 53395962.0
+    },
+    {
+     "player": "Ez Abde",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 60223994.0,
+     "points": 75.0,
+     "average": 6.25,
+     "status": "ok",
+     "clause": 84195490.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621687",
+   "team": "Don cipotedelaMancha",
+   "position": 6,
+   "previous_position": 5,
+   "points": 701.0,
+   "week_points": 8.0,
+   "value": 256333561.0,
+   "players": 21,
+   "payments": 6,
+   "worst_week": 8.0,
+   "best_week": 60.0,
+   "relegation": true,
+   "promotion": false,
+   "squad": [
+    {
+     "player": "Agirrezabala",
+     "position": "POR",
+     "position_id": 1,
+     "value": 16098416.0,
+     "points": 84.0,
+     "average": 5.6,
+     "status": "ok",
+     "clause": 33000000.0
+    },
+    {
+     "player": "Bayindir",
+     "position": "POR",
+     "position_id": 1,
+     "value": 717877.0,
+     "points": 0.0,
+     "average": 0.0,
+     "status": "ok",
+     "clause": 1200000.0
+    },
+    {
+     "player": "Iván Villar",
+     "position": "POR",
+     "position_id": 1,
+     "value": 701544.0,
+     "points": 0.0,
+     "average": 0.0,
+     "status": "ok",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Cucurella",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 53890312.0,
+     "points": 72.0,
+     "average": 4.5,
+     "status": "ok",
+     "clause": 63642333.0
+    },
+    {
+     "player": "Lejeune",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 18146149.0,
+     "points": 63.0,
+     "average": 3.9375,
+     "status": "injured",
+     "clause": 20129575.0
+    },
+    {
+     "player": "Sergio Gómez",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 7546418.0,
+     "points": 48.0,
+     "average": 3.0,
+     "status": "ok",
+     "clause": 31451466.0
+    },
+    {
+     "player": "Ximo Navarro",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1275712.0,
+     "points": 29.0,
+     "average": 1.9333333333333333,
+     "status": "ok",
+     "clause": 9738878.0
+    },
+    {
+     "player": "Gudelj",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1711336.0,
+     "points": 27.0,
+     "average": 2.25,
+     "status": "ok",
+     "clause": 9145261.0
+    },
+    {
+     "player": "Pablo",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 468964.0,
+     "points": 0.0,
+     "average": 0.0,
+     "status": "out_of_league",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Javi Guerra",
+     "position": "MED",
+     "position_id": 3,
+     "value": 22636532.0,
+     "points": 87.0,
+     "average": 5.8,
+     "status": "ok",
+     "clause": 41354960.0
+    },
+    {
+     "player": "Valverde",
+     "position": "MED",
+     "position_id": 3,
+     "value": 87042938.0,
+     "points": 87.0,
+     "average": 5.8,
+     "status": "ok",
+     "clause": 108319905.0
+    },
+    {
+     "player": "Blanco",
+     "position": "MED",
+     "position_id": 3,
+     "value": 11733182.0,
+     "points": 65.0,
+     "average": 4.0625,
+     "status": "ok",
+     "clause": 13000000.0
+    },
+    {
+     "player": "Moncayola",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3807980.0,
+     "points": 52.0,
+     "average": 3.466666666666667,
+     "status": "ok",
+     "clause": 9777965.0
+    },
+    {
+     "player": "Thiago",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1266912.0,
+     "points": 51.0,
+     "average": 3.642857142857143,
+     "status": "ok",
+     "clause": 5000000.0
+    },
+    {
+     "player": "Turrientes",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1931093.0,
+     "points": 38.0,
+     "average": 2.375,
+     "status": "ok",
+     "clause": 5135955.0
+    },
+    {
+     "player": "Urko",
+     "position": "MED",
+     "position_id": 3,
+     "value": 919376.0,
+     "points": 20.0,
+     "average": 2.0,
+     "status": "injured",
+     "clause": 8332935.0
+    },
+    {
+     "player": "Satriano",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 15948072.0,
+     "points": 76.0,
+     "average": 5.066666666666666,
+     "status": "ok",
+     "clause": 23306101.0
+    },
+    {
+     "player": "Pablo García",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 2843350.0,
+     "points": 52.0,
+     "average": 3.7142857142857144,
+     "status": "injured",
+     "clause": 9000000.0
+    },
+    {
+     "player": "Oskarsson",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 5579680.0,
+     "points": 47.0,
+     "average": 3.357142857142857,
+     "status": "ok",
+     "clause": 8000000.0
+    },
+    {
+     "player": "Joaquín",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 945936.0,
+     "points": 37.0,
+     "average": 2.8461538461538463,
+     "status": "ok",
+     "clause": 13783810.0
+    },
+    {
+     "player": "Sadiq",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 1121782.0,
+     "points": 30.0,
+     "average": 3.75,
+     "status": "ok",
+     "clause": 4000000.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621293",
+   "team": "Lecumberri FC",
+   "position": 7,
+   "previous_position": 8,
+   "points": 682.0,
+   "week_points": 33.0,
+   "value": 147071147.0,
+   "players": 17,
+   "payments": 8,
+   "worst_week": 18.0,
+   "best_week": 64.0,
+   "relegation": true,
+   "promotion": false,
+   "squad": [
+    {
+     "player": "Vlachodimos",
+     "position": "POR",
+     "position_id": 1,
+     "value": 16608309.0,
+     "points": 96.0,
+     "average": 6.0,
+     "status": "ok",
+     "clause": 18451502.0
+    },
+    {
+     "player": "Marcos Llorente",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 52210132.0,
+     "points": 79.0,
+     "average": 4.9375,
+     "status": "ok",
+     "clause": 61853240.0
+    },
+    {
+     "player": "Freeman",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 14100683.0,
+     "points": 77.0,
+     "average": 4.8125,
+     "status": "ok",
+     "clause": 14100683.0
+    },
+    {
+     "player": "Costa",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1206673.0,
+     "points": 44.0,
+     "average": 2.75,
+     "status": "ok",
+     "clause": 1600000.0
+    },
+    {
+     "player": "Belocian",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1271437.0,
+     "points": 42.0,
+     "average": 3.5,
+     "status": "ok",
+     "clause": 1459842.0
+    },
+    {
+     "player": "Javi Rodríguez",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 5593149.0,
+     "points": 39.0,
+     "average": 2.6,
+     "status": "ok",
+     "clause": 11150000.0
+    },
+    {
+     "player": "Einar",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1223866.0,
+     "points": 32.0,
+     "average": 2.1333333333333333,
+     "status": "ok",
+     "clause": 12074978.0
+    },
+    {
+     "player": "Vivian",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 4536827.0,
+     "points": 27.0,
+     "average": 4.5,
+     "status": "doubtful",
+     "clause": 12000000.0
+    },
+    {
+     "player": "Boselli",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 749376.0,
+     "points": 26.0,
+     "average": 1.8571428571428572,
+     "status": "suspended",
+     "clause": 1000000.0
+    },
+    {
+     "player": "Álvaro García",
+     "position": "MED",
+     "position_id": 3,
+     "value": 7707489.0,
+     "points": 72.0,
+     "average": 4.8,
+     "status": "ok",
+     "clause": 27342651.0
+    },
+    {
+     "player": "Moi Gómez",
+     "position": "MED",
+     "position_id": 3,
+     "value": 8125399.0,
+     "points": 67.0,
+     "average": 6.090909090909091,
+     "status": "injured",
+     "clause": 8306727.0
+    },
+    {
+     "player": "Redondo",
+     "position": "MED",
+     "position_id": 3,
+     "value": 3634148.0,
+     "points": 61.0,
+     "average": 4.066666666666666,
+     "status": "suspended",
+     "clause": 5600000.0
+    },
+    {
+     "player": "Larrubia",
+     "position": "MED",
+     "position_id": 3,
+     "value": 8649051.0,
+     "points": 50.0,
+     "average": 3.3333333333333335,
+     "status": "ok",
+     "clause": 11673994.0
+    },
+    {
+     "player": "Dotor",
+     "position": "MED",
+     "position_id": 3,
+     "value": 2818125.0,
+     "points": 49.0,
+     "average": 3.769230769230769,
+     "status": "injured",
+     "clause": 4761755.0
+    },
+    {
+     "player": "Niño",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 8273053.0,
+     "points": 67.0,
+     "average": 6.090909090909091,
+     "status": "ok",
+     "clause": 16035562.0
+    },
+    {
+     "player": "Ejuke",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 2132050.0,
+     "points": 59.0,
+     "average": 3.6875,
+     "status": "ok",
+     "clause": 3588228.0
+    },
+    {
+     "player": "Bryan",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 8231380.0,
+     "points": 48.0,
+     "average": 4.0,
+     "status": "ok",
+     "clause": 13491241.0
+    }
+   ]
+  },
+  {
+   "team_id": "37621299",
+   "team": "Sergio Lopera_UVI",
+   "position": 8,
+   "previous_position": 7,
+   "points": 675.0,
+   "week_points": 15.0,
+   "value": 236438968.0,
+   "players": 14,
+   "payments": 10,
+   "worst_week": 11.0,
+   "best_week": 64.0,
+   "relegation": true,
+   "promotion": false,
+   "squad": [
+    {
+     "player": "Oblak",
+     "position": "POR",
+     "position_id": 1,
+     "value": 38028776.0,
+     "points": 112.0,
+     "average": 7.0,
+     "status": "ok",
+     "clause": 63091627.0
+    },
+    {
+     "player": "C. Rivero",
+     "position": "POR",
+     "position_id": 1,
+     "value": 697604.0,
+     "points": 0.0,
+     "average": 0.0,
+     "status": "ok",
+     "clause": 1700000.0
+    },
+    {
+     "player": "Dela",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 9580358.0,
+     "points": 72.0,
+     "average": 4.8,
+     "status": "ok",
+     "clause": 17770599.0
+    },
+    {
+     "player": "Quagliata",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 3868255.0,
+     "points": 56.0,
+     "average": 3.7333333333333334,
+     "status": "ok",
+     "clause": 3868255.0
+    },
+    {
+     "player": "M. Loureiro",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 1656568.0,
+     "points": 46.0,
+     "average": 3.066666666666667,
+     "status": "ok",
+     "clause": 1703688.0
+    },
+    {
+     "player": "Mandi",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 4188880.0,
+     "points": 45.0,
+     "average": 3.0,
+     "status": "ok",
+     "clause": 8415081.0
+    },
+    {
+     "player": "Kiko F.",
+     "position": "DEF",
+     "position_id": 2,
+     "value": 744374.0,
+     "points": 11.0,
+     "average": 1.1,
+     "status": "doubtful",
+     "clause": 2000000.0
+    },
+    {
+     "player": "Isco",
+     "position": "MED",
+     "position_id": 3,
+     "value": 95877669.0,
+     "points": 103.0,
+     "average": 6.866666666666666,
+     "status": "ok",
+     "clause": 95877669.0
+    },
+    {
+     "player": "Fornals",
+     "position": "MED",
+     "position_id": 3,
+     "value": 53334920.0,
+     "points": 88.0,
+     "average": 5.866666666666666,
+     "status": "injured",
+     "clause": 60000000.0
+    },
+    {
+     "player": "Germán V.",
+     "position": "MED",
+     "position_id": 3,
+     "value": 20837609.0,
+     "points": 78.0,
+     "average": 4.875,
+     "status": "ok",
+     "clause": 24674724.0
+    },
+    {
+     "player": "Gorrotxa",
+     "position": "MED",
+     "position_id": 3,
+     "value": 1025540.0,
+     "points": 33.0,
+     "average": 2.357142857142857,
+     "status": "ok",
+     "clause": 4193220.0
+    },
+    {
+     "player": "Pablo Durán",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 1050830.0,
+     "points": 50.0,
+     "average": 3.5714285714285716,
+     "status": "ok",
+     "clause": 5271554.0
+    },
+    {
+     "player": "Enes Ünal",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 4827826.0,
+     "points": 45.0,
+     "average": 3.2142857142857144,
+     "status": "ok",
+     "clause": 18756205.0
+    },
+    {
+     "player": "Morante",
+     "position": "DEL",
+     "position_id": 4,
+     "value": 719759.0,
+     "points": 10.0,
+     "average": 1.4285714285714286,
+     "status": "ok",
+     "clause": 1000000.0
+    }
+   ]
+  }
+ ],
+ "lineup_weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "evolution": {
+  "weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "teams": [
+   {
+    "team_id": "37622426",
+    "team": "Real Cortijo F.C",
+    "total": [
+     57.0,
+     101.0,
+     160.0,
+     212.0,
+     272.0,
+     292.0,
+     335.0,
+     375.0,
+     455.0,
+     507.0,
+     583.0,
+     643.0,
+     698.0,
+     782.0,
+     848.0,
+     884.0
+    ],
+    "week": [
+     57.0,
+     44.0,
+     59.0,
+     52.0,
+     60.0,
+     20.0,
+     43.0,
+     40.0,
+     80.0,
+     52.0,
+     76.0,
+     60.0,
+     55.0,
+     84.0,
+     66.0,
+     36.0
+    ],
+    "last_total": 884.0
+   },
+   {
+    "team_id": "37621151",
+    "team": "La Cerdineta",
+    "total": [
+     38.0,
+     106.0,
+     176.0,
+     245.0,
+     304.0,
+     356.0,
+     396.0,
+     436.0,
+     470.0,
+     522.0,
+     594.0,
+     665.0,
+     725.0,
+     782.0,
+     830.0,
+     837.0
+    ],
+    "week": [
+     38.0,
+     68.0,
+     70.0,
+     69.0,
+     59.0,
+     52.0,
+     40.0,
+     40.0,
+     34.0,
+     52.0,
+     72.0,
+     71.0,
+     60.0,
+     57.0,
+     48.0,
+     7.0
+    ],
+    "last_total": 837.0
+   },
+   {
+    "team_id": "37621218",
+    "team": "Floperneta",
+    "total": [
+     34.0,
+     75.0,
+     121.0,
+     173.0,
+     210.0,
+     262.0,
+     303.0,
+     356.0,
+     417.0,
+     487.0,
+     522.0,
+     592.0,
+     652.0,
+     716.0,
+     803.0,
+     805.0
+    ],
+    "week": [
+     34.0,
+     41.0,
+     46.0,
+     52.0,
+     37.0,
+     52.0,
+     41.0,
+     53.0,
+     61.0,
+     70.0,
+     35.0,
+     70.0,
+     60.0,
+     64.0,
+     87.0,
+     2.0
+    ],
+    "last_total": 805.0
+   },
+   {
+    "team_id": "37621306",
+    "team": "Samuel Castellanos",
+    "total": [
+     25.0,
+     86.0,
+     125.0,
+     172.0,
+     223.0,
+     285.0,
+     345.0,
+     389.0,
+     428.0,
+     490.0,
+     540.0,
+     592.0,
+     645.0,
+     727.0,
+     787.0,
+     802.0
+    ],
+    "week": [
+     25.0,
+     61.0,
+     39.0,
+     47.0,
+     51.0,
+     62.0,
+     60.0,
+     44.0,
+     39.0,
+     62.0,
+     50.0,
+     52.0,
+     53.0,
+     82.0,
+     60.0,
+     15.0
+    ],
+    "last_total": 802.0
+   },
+   {
+    "team_id": "37621655",
+    "team": "Los 11 de Riquelme",
+    "total": [
+     34.0,
+     57.0,
+     98.0,
+     143.0,
+     198.0,
+     246.0,
+     281.0,
+     318.0,
+     377.0,
+     408.0,
+     480.0,
+     543.0,
+     607.0,
+     649.0,
+     692.0,
+     705.0
+    ],
+    "week": [
+     34.0,
+     23.0,
+     41.0,
+     45.0,
+     55.0,
+     48.0,
+     35.0,
+     37.0,
+     59.0,
+     31.0,
+     72.0,
+     63.0,
+     64.0,
+     42.0,
+     43.0,
+     13.0
+    ],
+    "last_total": 705.0
+   },
+   {
+    "team_id": "37621687",
+    "team": "Don cipotedelaMancha",
+    "total": [
+     52.0,
+     98.0,
+     139.0,
+     169.0,
+     229.0,
+     280.0,
+     324.0,
+     369.0,
+     418.0,
+     455.0,
+     515.0,
+     550.0,
+     598.0,
+     634.0,
+     693.0,
+     701.0
+    ],
+    "week": [
+     52.0,
+     46.0,
+     41.0,
+     30.0,
+     60.0,
+     51.0,
+     44.0,
+     45.0,
+     49.0,
+     37.0,
+     60.0,
+     35.0,
+     48.0,
+     36.0,
+     59.0,
+     8.0
+    ],
+    "last_total": 701.0
+   },
+   {
+    "team_id": "37621293",
+    "team": "Lecumberri FC",
+    "total": [
+     47.0,
+     104.0,
+     137.0,
+     195.0,
+     245.0,
+     268.0,
+     332.0,
+     363.0,
+     411.0,
+     464.0,
+     513.0,
+     568.0,
+     612.0,
+     631.0,
+     649.0,
+     682.0
+    ],
+    "week": [
+     47.0,
+     57.0,
+     33.0,
+     58.0,
+     50.0,
+     23.0,
+     64.0,
+     31.0,
+     48.0,
+     53.0,
+     49.0,
+     55.0,
+     44.0,
+     19.0,
+     18.0,
+     33.0
+    ],
+    "last_total": 682.0
+   },
+   {
+    "team_id": "37621299",
+    "team": "Sergio Lopera_UVI",
+    "total": [
+     64.0,
+     103.0,
+     153.0,
+     192.0,
+     203.0,
+     249.0,
+     289.0,
+     339.0,
+     382.0,
+     423.0,
+     454.0,
+     499.0,
+     558.0,
+     617.0,
+     660.0,
+     675.0
+    ],
+    "week": [
+     64.0,
+     39.0,
+     50.0,
+     39.0,
+     11.0,
+     46.0,
+     40.0,
+     50.0,
+     43.0,
+     41.0,
+     31.0,
+     45.0,
+     59.0,
+     59.0,
+     43.0,
+     15.0
+    ],
+    "last_total": 675.0
+   }
+  ],
+  "payers": {
+   "1": [
+    "37621218",
+    "37621306",
+    "37621655"
+   ],
+   "2": [
+    "37621218",
+    "37621299",
+    "37621655"
+   ],
+   "3": [
+    "37621293",
+    "37621306",
+    "37621655",
+    "37621687"
+   ],
+   "4": [
+    "37621299",
+    "37621655",
+    "37621687"
+   ],
+   "5": [
+    "37621218",
+    "37621293",
+    "37621299"
+   ],
+   "6": [
+    "37621293",
+    "37621299",
+    "37622426"
+   ],
+   "7": [
+    "37621151",
+    "37621299",
+    "37621655"
+   ],
+   "8": [
+    "37621151",
+    "37621293",
+    "37621655",
+    "37622426"
+   ],
+   "9": [
+    "37621151",
+    "37621299",
+    "37621306"
+   ],
+   "10": [
+    "37621299",
+    "37621655",
+    "37621687"
+   ],
+   "11": [
+    "37621218",
+    "37621293",
+    "37621299"
+   ],
+   "12": [
+    "37621299",
+    "37621306",
+    "37621687"
+   ],
+   "13": [
+    "37621293",
+    "37621306",
+    "37621687"
+   ],
+   "14": [
+    "37621293",
+    "37621655",
+    "37621687"
+   ],
+   "15": [
+    "37621293",
+    "37621299",
+    "37621655"
+   ],
+   "16": [
+    "37621218",
+    "37621151",
+    "37621687"
+   ]
+  }
+ },
+ "market": {
+  "system": [
+   {
+    "source": "system",
+    "player": "Gordon",
+    "position": "DEL",
+    "value": 69549465.0,
+    "price": 69549465.0,
+    "bids": 4,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": 10858763.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 59853076,
+      "delta": 1162374
+     },
+     {
+      "date": "2026-12-07",
+      "value": 61651451,
+      "delta": 1798375
+     },
+     {
+      "date": "2026-12-08",
+      "value": 63635185,
+      "delta": 1983734
+     },
+     {
+      "date": "2026-12-09",
+      "value": 65536022,
+      "delta": 1900837
+     },
+     {
+      "date": "2026-12-10",
+      "value": 66942583,
+      "delta": 1406561
+     },
+     {
+      "date": "2026-12-11",
+      "value": 68342294,
+      "delta": 1399711
+     },
+     {
+      "date": "2026-12-12",
+      "value": 69549465,
+      "delta": 1207171
+     }
+    ],
+    "last_points": [
+     {
+      "week": 23,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 11,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 9,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 2,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Giménez",
+    "position": "DEF",
+    "value": 24913474.0,
+    "price": 24913474.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -2231016.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 26706052,
+      "delta": -438438
+     },
+     {
+      "date": "2026-12-07",
+      "value": 26257089,
+      "delta": -448963
+     },
+     {
+      "date": "2026-12-08",
+      "value": 25877432,
+      "delta": -379657
+     },
+     {
+      "date": "2026-12-09",
+      "value": 25501983,
+      "delta": -375449
+     },
+     {
+      "date": "2026-12-10",
+      "value": 25221954,
+      "delta": -280029
+     },
+     {
+      "date": "2026-12-11",
+      "value": 25076488,
+      "delta": -145466
+     },
+     {
+      "date": "2026-12-12",
+      "value": 24913474,
+      "delta": -163014
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 12,
+      "ideal": true
+     },
+     {
+      "week": 11,
+      "points": 3,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Danjuma",
+    "position": "DEL",
+    "value": 3689303.0,
+    "price": 3689303.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": 325181.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 3306169,
+      "delta": -57953
+     },
+     {
+      "date": "2026-12-07",
+      "value": 3266553,
+      "delta": -39616
+     },
+     {
+      "date": "2026-12-08",
+      "value": 3344737,
+      "delta": 78184
+     },
+     {
+      "date": "2026-12-09",
+      "value": 3439804,
+      "delta": 95067
+     },
+     {
+      "date": "2026-12-10",
+      "value": 3504608,
+      "delta": 64804
+     },
+     {
+      "date": "2026-12-11",
+      "value": 3594586,
+      "delta": 89978
+     },
+     {
+      "date": "2026-12-12",
+      "value": 3689303,
+      "delta": 94717
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 17,
+      "ideal": true
+     },
+     {
+      "week": 14,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 10,
+      "points": 2,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "P. Martínez",
+    "position": "MED",
+    "value": 2075059.0,
+    "price": 2075059.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -288684.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 2320831,
+      "delta": -42912
+     },
+     {
+      "date": "2026-12-07",
+      "value": 2277763,
+      "delta": -43068
+     },
+     {
+      "date": "2026-12-08",
+      "value": 2231889,
+      "delta": -45874
+     },
+     {
+      "date": "2026-12-09",
+      "value": 2185459,
+      "delta": -46430
+     },
+     {
+      "date": "2026-12-10",
+      "value": 2140937,
+      "delta": -44522
+     },
+     {
+      "date": "2026-12-11",
+      "value": 2104335,
+      "delta": -36602
+     },
+     {
+      "date": "2026-12-12",
+      "value": 2075059,
+      "delta": -29276
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 9,
+      "points": 15,
+      "ideal": true
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Recio",
+    "position": "DEF",
+    "value": 1730201.0,
+    "price": 1730201.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -294272.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 1981365,
+      "delta": -43108
+     },
+     {
+      "date": "2026-12-07",
+      "value": 1936186,
+      "delta": -45179
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1891600,
+      "delta": -44586
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1847021,
+      "delta": -44579
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1805268,
+      "delta": -41753
+     },
+     {
+      "date": "2026-12-11",
+      "value": 1767080,
+      "delta": -38188
+     },
+     {
+      "date": "2026-12-12",
+      "value": 1730201,
+      "delta": -36879
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": -1,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": -1,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 10,
+      "points": 4,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "A. Santiago",
+    "position": "MED",
+    "value": 1470342.0,
+    "price": 1470342.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -48815.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 1504683,
+      "delta": -14474
+     },
+     {
+      "date": "2026-12-07",
+      "value": 1491307,
+      "delta": -13376
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1478663,
+      "delta": -12644
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1474074,
+      "delta": -4589
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1469823,
+      "delta": -4251
+     },
+     {
+      "date": "2026-12-11",
+      "value": 1465542,
+      "delta": -4281
+     },
+     {
+      "date": "2026-12-12",
+      "value": 1470342,
+      "delta": 4800
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 3,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Hector Fort",
+    "position": "DEF",
+    "value": 1293490.0,
+    "price": 1293490.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -193240.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 1457821,
+      "delta": -28909
+     },
+     {
+      "date": "2026-12-07",
+      "value": 1428968,
+      "delta": -28853
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1399918,
+      "delta": -29050
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1370950,
+      "delta": -28968
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1343397,
+      "delta": -27553
+     },
+     {
+      "date": "2026-12-11",
+      "value": 1316608,
+      "delta": -26789
+     },
+     {
+      "date": "2026-12-12",
+      "value": 1293490,
+      "delta": -23118
+     }
+    ],
+    "last_points": [
+     {
+      "week": 23,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": -1,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 2,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Bordalás",
+    "position": "ENT",
+    "value": 1036897.0,
+    "price": 1036897.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -112573.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 1134052,
+      "delta": -15418
+     },
+     {
+      "date": "2026-12-07",
+      "value": 1118149,
+      "delta": -15903
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1101532,
+      "delta": -16617
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1084499,
+      "delta": -17033
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1068404,
+      "delta": -16095
+     },
+     {
+      "date": "2026-12-11",
+      "value": 1052006,
+      "delta": -16398
+     },
+     {
+      "date": "2026-12-12",
+      "value": 1036897,
+      "delta": -15109
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 5,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Javier Aguirre",
+    "position": "ENT",
+    "value": 769911.0,
+    "price": 769911.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -24262.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 792966,
+      "delta": -1207
+     },
+     {
+      "date": "2026-12-07",
+      "value": 790707,
+      "delta": -2259
+     },
+     {
+      "date": "2026-12-08",
+      "value": 787188,
+      "delta": -3519
+     },
+     {
+      "date": "2026-12-09",
+      "value": 782729,
+      "delta": -4459
+     },
+     {
+      "date": "2026-12-10",
+      "value": 778705,
+      "delta": -4024
+     },
+     {
+      "date": "2026-12-11",
+      "value": 773895,
+      "delta": -4810
+     },
+     {
+      "date": "2026-12-12",
+      "value": 769911,
+      "delta": -3984
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 5,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Asencio",
+    "position": "DEF",
+    "value": 752031.0,
+    "price": 752031.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -15146.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 767050,
+      "delta": -127
+     },
+     {
+      "date": "2026-12-07",
+      "value": 765827,
+      "delta": -1223
+     },
+     {
+      "date": "2026-12-08",
+      "value": 766137,
+      "delta": 310
+     },
+     {
+      "date": "2026-12-09",
+      "value": 762520,
+      "delta": -3617
+     },
+     {
+      "date": "2026-12-10",
+      "value": 759304,
+      "delta": -3216
+     },
+     {
+      "date": "2026-12-11",
+      "value": 755270,
+      "delta": -4034
+     },
+     {
+      "date": "2026-12-12",
+      "value": 752031,
+      "delta": -3239
+     }
+    ],
+    "last_points": [
+     {
+      "week": 7,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 6,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 5,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Kevin",
+    "position": "DEL",
+    "value": 701300.0,
+    "price": 701300.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -1567.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 705313,
+      "delta": 2446
+     },
+     {
+      "date": "2026-12-07",
+      "value": 706560,
+      "delta": 1247
+     },
+     {
+      "date": "2026-12-08",
+      "value": 706407,
+      "delta": -153
+     },
+     {
+      "date": "2026-12-09",
+      "value": 705179,
+      "delta": -1228
+     },
+     {
+      "date": "2026-12-10",
+      "value": 704257,
+      "delta": -922
+     },
+     {
+      "date": "2026-12-11",
+      "value": 702425,
+      "delta": -1832
+     },
+     {
+      "date": "2026-12-12",
+      "value": 701300,
+      "delta": -1125
+     }
+    ],
+    "last_points": [
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 10,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 9,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 8,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Fran Pérez",
+    "position": "MED",
+    "value": 700003.0,
+    "price": 700003.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": -1138.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 703656,
+      "delta": 2515
+     },
+     {
+      "date": "2026-12-07",
+      "value": 704969,
+      "delta": 1313
+     },
+     {
+      "date": "2026-12-08",
+      "value": 704879,
+      "delta": -90
+     },
+     {
+      "date": "2026-12-09",
+      "value": 703712,
+      "delta": -1167
+     },
+     {
+      "date": "2026-12-10",
+      "value": 702849,
+      "delta": -863
+     },
+     {
+      "date": "2026-12-11",
+      "value": 701074,
+      "delta": -1775
+     },
+     {
+      "date": "2026-12-12",
+      "value": 700003,
+      "delta": -1071
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "system",
+    "player": "Ballestero",
+    "position": "DEF",
+    "value": 632505.0,
+    "price": 632505.0,
+    "bids": 0,
+    "offers": null,
+    "clause": null,
+    "seller": null,
+    "closes": "2026-12-13T08:55:00+01:00",
+    "value_7d": 21186.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 617427,
+      "delta": 6108
+     },
+     {
+      "date": "2026-12-07",
+      "value": 622189,
+      "delta": 4762
+     },
+     {
+      "date": "2026-12-08",
+      "value": 625410,
+      "delta": 3221
+     },
+     {
+      "date": "2026-12-09",
+      "value": 627422,
+      "delta": 2012
+     },
+     {
+      "date": "2026-12-10",
+      "value": 629610,
+      "delta": 2188
+     },
+     {
+      "date": "2026-12-11",
+      "value": 630764,
+      "delta": 1154
+     },
+     {
+      "date": "2026-12-12",
+      "value": 632505,
+      "delta": 1741
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   }
+  ],
+  "managers": [
+   {
+    "source": "manager",
+    "player": "Grimaldo",
+    "position": "DEF",
+    "value": 114907093.0,
+    "price": 114907093.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 114907093.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-15T06:32:47+01:00",
+    "value_7d": 5573585.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 111037075,
+      "delta": 1703567
+     },
+     {
+      "date": "2026-12-07",
+      "value": 112306972,
+      "delta": 1269897
+     },
+     {
+      "date": "2026-12-08",
+      "value": 113142535,
+      "delta": 835563
+     },
+     {
+      "date": "2026-12-09",
+      "value": 113942994,
+      "delta": 800459
+     },
+     {
+      "date": "2026-12-10",
+      "value": 114490275,
+      "delta": 547281
+     },
+     {
+      "date": "2026-12-11",
+      "value": 114754313,
+      "delta": 264038
+     },
+     {
+      "date": "2026-12-12",
+      "value": 114907093,
+      "delta": 152780
+     }
+    ],
+    "last_points": [
+     {
+      "week": 23,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 11,
+      "ideal": true
+     },
+     {
+      "week": 13,
+      "points": 15,
+      "ideal": true
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Nico Williams",
+    "position": "DEL",
+    "value": 96004801.0,
+    "price": 97782913.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 108598255.0,
+    "seller": "Floperneta",
+    "closes": "2026-12-13T12:44:38+01:00",
+    "value_7d": -1773177.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 98598255,
+      "delta": 820277
+     },
+     {
+      "date": "2026-12-07",
+      "value": 99389078,
+      "delta": 790823
+     },
+     {
+      "date": "2026-12-08",
+      "value": 99291583,
+      "delta": -97495
+     },
+     {
+      "date": "2026-12-09",
+      "value": 98578562,
+      "delta": -713021
+     },
+     {
+      "date": "2026-12-10",
+      "value": 97782604,
+      "delta": -795958
+     },
+     {
+      "date": "2026-12-11",
+      "value": 96879285,
+      "delta": -903319
+     },
+     {
+      "date": "2026-12-12",
+      "value": 96004801,
+      "delta": -874484
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 13,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 11,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 11,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Pepelu",
+    "position": "MED",
+    "value": 83965652.0,
+    "price": 83965652.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 83965652.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-15T06:32:59+01:00",
+    "value_7d": 8875459.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 76058502,
+      "delta": 968309
+     },
+     {
+      "date": "2026-12-07",
+      "value": 77062035,
+      "delta": 1003533
+     },
+     {
+      "date": "2026-12-08",
+      "value": 78723078,
+      "delta": 1661043
+     },
+     {
+      "date": "2026-12-09",
+      "value": 80478350,
+      "delta": 1755272
+     },
+     {
+      "date": "2026-12-10",
+      "value": 82115285,
+      "delta": 1636935
+     },
+     {
+      "date": "2026-12-11",
+      "value": 83209920,
+      "delta": 1094635
+     },
+     {
+      "date": "2026-12-12",
+      "value": 83965652,
+      "delta": 755732
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 11,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 7,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 8,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Berenguer",
+    "position": "DEL",
+    "value": 81383450.0,
+    "price": 81383450.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 81383450.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-15T06:33:24+01:00",
+    "value_7d": 14068975.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 69374422,
+      "delta": 2059947
+     },
+     {
+      "date": "2026-12-07",
+      "value": 71513919,
+      "delta": 2139497
+     },
+     {
+      "date": "2026-12-08",
+      "value": 73570977,
+      "delta": 2057058
+     },
+     {
+      "date": "2026-12-09",
+      "value": 75952377,
+      "delta": 2381400
+     },
+     {
+      "date": "2026-12-10",
+      "value": 77825259,
+      "delta": 1872882
+     },
+     {
+      "date": "2026-12-11",
+      "value": 79775864,
+      "delta": 1950605
+     },
+     {
+      "date": "2026-12-12",
+      "value": 81383450,
+      "delta": 1607586
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 9,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 7,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Budimir",
+    "position": "DEL",
+    "value": 68464597.0,
+    "price": 69079471.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 72123221.0,
+    "seller": "Floperneta",
+    "closes": "2026-12-14T08:57:56+01:00",
+    "value_7d": -2716295.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 70996352,
+      "delta": -184540
+     },
+     {
+      "date": "2026-12-07",
+      "value": 70885661,
+      "delta": -110691
+     },
+     {
+      "date": "2026-12-08",
+      "value": 70723443,
+      "delta": -162218
+     },
+     {
+      "date": "2026-12-09",
+      "value": 70307634,
+      "delta": -415809
+     },
+     {
+      "date": "2026-12-10",
+      "value": 69743820,
+      "delta": -563814
+     },
+     {
+      "date": "2026-12-11",
+      "value": 69079471,
+      "delta": -664349
+     },
+     {
+      "date": "2026-12-12",
+      "value": 68464597,
+      "delta": -614874
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 12,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 11,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Fornals",
+    "position": "MED",
+    "value": 53334920.0,
+    "price": 54596977.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 60000000.0,
+    "seller": "Sergio Lopera_UVI",
+    "closes": "2026-12-14T13:57:26+01:00",
+    "value_7d": -180944.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 52946012,
+      "delta": -569852
+     },
+     {
+      "date": "2026-12-07",
+      "value": 52534229,
+      "delta": -411783
+     },
+     {
+      "date": "2026-12-08",
+      "value": 53298248,
+      "delta": 764019
+     },
+     {
+      "date": "2026-12-09",
+      "value": 54363501,
+      "delta": 1065253
+     },
+     {
+      "date": "2026-12-10",
+      "value": 55243847,
+      "delta": 880346
+     },
+     {
+      "date": "2026-12-11",
+      "value": 54596977,
+      "delta": -646870
+     },
+     {
+      "date": "2026-12-12",
+      "value": 53334920,
+      "delta": -1262057
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 13,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 7,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 13,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Ángel Pérez",
+    "position": "MED",
+    "value": 53534651.0,
+    "price": 51528494.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 53534651.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:56:23+01:00",
+    "value_7d": 8991311.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 45947294,
+      "delta": 1403954
+     },
+     {
+      "date": "2026-12-07",
+      "value": 47437004,
+      "delta": 1489710
+     },
+     {
+      "date": "2026-12-08",
+      "value": 48825912,
+      "delta": 1388908
+     },
+     {
+      "date": "2026-12-09",
+      "value": 50277468,
+      "delta": 1451556
+     },
+     {
+      "date": "2026-12-10",
+      "value": 51528537,
+      "delta": 1251069
+     },
+     {
+      "date": "2026-12-11",
+      "value": 52607089,
+      "delta": 1078552
+     },
+     {
+      "date": "2026-12-12",
+      "value": 53534651,
+      "delta": 927562
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 7,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 14,
+      "ideal": true
+     },
+     {
+      "week": 12,
+      "points": 3,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Konaté",
+    "position": "DEF",
+    "value": 41677671.0,
+    "price": 41677671.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 42300279.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-15T06:32:38+01:00",
+    "value_7d": -4452920.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 45042035,
+      "delta": -1088556
+     },
+     {
+      "date": "2026-12-07",
+      "value": 43956642,
+      "delta": -1085393
+     },
+     {
+      "date": "2026-12-08",
+      "value": 43010710,
+      "delta": -945932
+     },
+     {
+      "date": "2026-12-09",
+      "value": 42300282,
+      "delta": -710428
+     },
+     {
+      "date": "2026-12-10",
+      "value": 41867088,
+      "delta": -433194
+     },
+     {
+      "date": "2026-12-11",
+      "value": 41651926,
+      "delta": -215162
+     },
+     {
+      "date": "2026-12-12",
+      "value": 41677671,
+      "delta": 25745
+     }
+    ],
+    "last_points": [
+     {
+      "week": 14,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 5,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 9,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 7,
+      "ideal": false
+     },
+     {
+      "week": 10,
+      "points": 4,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Canales",
+    "position": "MED",
+    "value": 16056844.0,
+    "price": 15468421.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 16056844.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:24:31+01:00",
+    "value_7d": 1788617.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 14347213,
+      "delta": 78986
+     },
+     {
+      "date": "2026-12-07",
+      "value": 14610804,
+      "delta": 263591
+     },
+     {
+      "date": "2026-12-08",
+      "value": 14948140,
+      "delta": 337336
+     },
+     {
+      "date": "2026-12-09",
+      "value": 15234644,
+      "delta": 286504
+     },
+     {
+      "date": "2026-12-10",
+      "value": 15468432,
+      "delta": 233788
+     },
+     {
+      "date": "2026-12-11",
+      "value": 15784533,
+      "delta": 316101
+     },
+     {
+      "date": "2026-12-12",
+      "value": 16056844,
+      "delta": 272311
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 12,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 8,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 1,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Tárrega",
+    "position": "DEF",
+    "value": 11383797.0,
+    "price": 10860740.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 14972243.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:56:48+01:00",
+    "value_7d": 1517641.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 9972243,
+      "delta": 106087
+     },
+     {
+      "date": "2026-12-07",
+      "value": 10048400,
+      "delta": 76157
+     },
+     {
+      "date": "2026-12-08",
+      "value": 10294146,
+      "delta": 245746
+     },
+     {
+      "date": "2026-12-09",
+      "value": 10576712,
+      "delta": 282566
+     },
+     {
+      "date": "2026-12-10",
+      "value": 10860586,
+      "delta": 283874
+     },
+     {
+      "date": "2026-12-11",
+      "value": 11092797,
+      "delta": 232211
+     },
+     {
+      "date": "2026-12-12",
+      "value": 11383797,
+      "delta": 291000
+     }
+    ],
+    "last_points": [
+     {
+      "week": 15,
+      "points": 11,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 13,
+      "ideal": true
+     },
+     {
+      "week": 12,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 9,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Olasagasti",
+    "position": "MED",
+    "value": 9488243.0,
+    "price": 9317045.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 9488243.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-14T08:19:08+01:00",
+    "value_7d": 985784.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 8616091,
+      "delta": 113632
+     },
+     {
+      "date": "2026-12-07",
+      "value": 8764561,
+      "delta": 148470
+     },
+     {
+      "date": "2026-12-08",
+      "value": 8893804,
+      "delta": 129243
+     },
+     {
+      "date": "2026-12-09",
+      "value": 9017621,
+      "delta": 123817
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9159713,
+      "delta": 142092
+     },
+     {
+      "date": "2026-12-11",
+      "value": 9317045,
+      "delta": 157332
+     },
+     {
+      "date": "2026-12-12",
+      "value": 9488243,
+      "delta": 171198
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 8,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 8,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 8,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "V. Chust",
+    "position": "DEF",
+    "value": 7208902.0,
+    "price": 7299834.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 8217751.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:56:44+01:00",
+    "value_7d": -476161.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 7588702,
+      "delta": -96361
+     },
+     {
+      "date": "2026-12-07",
+      "value": 7502197,
+      "delta": -86505
+     },
+     {
+      "date": "2026-12-08",
+      "value": 7443215,
+      "delta": -58982
+     },
+     {
+      "date": "2026-12-09",
+      "value": 7357167,
+      "delta": -86048
+     },
+     {
+      "date": "2026-12-10",
+      "value": 7299805,
+      "delta": -57362
+     },
+     {
+      "date": "2026-12-11",
+      "value": 7256402,
+      "delta": -43403
+     },
+     {
+      "date": "2026-12-12",
+      "value": 7208902,
+      "delta": -47500
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 7,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 6,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 4,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Gavi",
+    "position": "MED",
+    "value": 3878218.0,
+    "price": 3640394.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 3878218.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:24:37+01:00",
+    "value_7d": 516057.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 3316901,
+      "delta": -45260
+     },
+     {
+      "date": "2026-12-07",
+      "value": 3368461,
+      "delta": 51560
+     },
+     {
+      "date": "2026-12-08",
+      "value": 3437673,
+      "delta": 69212
+     },
+     {
+      "date": "2026-12-09",
+      "value": 3543582,
+      "delta": 105909
+     },
+     {
+      "date": "2026-12-10",
+      "value": 3640358,
+      "delta": 96776
+     },
+     {
+      "date": "2026-12-11",
+      "value": 3762284,
+      "delta": 121926
+     },
+     {
+      "date": "2026-12-12",
+      "value": 3878218,
+      "delta": 115934
+     }
+    ],
+    "last_points": [
+     {
+      "week": 23,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 10,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 2,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Pedrosa",
+    "position": "DEF",
+    "value": 2585926.0,
+    "price": 2591423.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 2585926.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:56:52+01:00",
+    "value_7d": -37313.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 2609404,
+      "delta": -13835
+     },
+     {
+      "date": "2026-12-07",
+      "value": 2602074,
+      "delta": -7330
+     },
+     {
+      "date": "2026-12-08",
+      "value": 2599387,
+      "delta": -2687
+     },
+     {
+      "date": "2026-12-09",
+      "value": 2596325,
+      "delta": -3062
+     },
+     {
+      "date": "2026-12-10",
+      "value": 2591424,
+      "delta": -4901
+     },
+     {
+      "date": "2026-12-11",
+      "value": 2590094,
+      "delta": -1330
+     },
+     {
+      "date": "2026-12-12",
+      "value": 2585926,
+      "delta": -4168
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 15,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 8,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 3,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Guridi",
+    "position": "MED",
+    "value": 1416654.0,
+    "price": 1461572.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 1461572.0,
+    "seller": "Real Cortijo F.C",
+    "closes": "2026-12-13T09:24:42+01:00",
+    "value_7d": -198726.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 1586532,
+      "delta": -28848
+     },
+     {
+      "date": "2026-12-07",
+      "value": 1557588,
+      "delta": -28944
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1526226,
+      "delta": -31362
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1492439,
+      "delta": -33787
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1461573,
+      "delta": -30866
+     },
+     {
+      "date": "2026-12-11",
+      "value": 1436460,
+      "delta": -25113
+     },
+     {
+      "date": "2026-12-12",
+      "value": 1416654,
+      "delta": -19806
+     }
+    ],
+    "last_points": [
+     {
+      "week": 16,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 14,
+      "points": 2,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 4,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   },
+   {
+    "source": "manager",
+    "player": "Kiko F.",
+    "position": "DEF",
+    "value": 744374.0,
+    "price": 747294.0,
+    "bids": null,
+    "offers": 1,
+    "clause": 2000000.0,
+    "seller": "Sergio Lopera_UVI",
+    "closes": "2026-12-14T13:57:10+01:00",
+    "value_7d": -15813.0,
+    "value_series": [
+     {
+      "date": "2026-12-06",
+      "value": 760340,
+      "delta": 153
+     },
+     {
+      "date": "2026-12-07",
+      "value": 759386,
+      "delta": -954
+     },
+     {
+      "date": "2026-12-08",
+      "value": 757120,
+      "delta": -2266
+     },
+     {
+      "date": "2026-12-09",
+      "value": 753864,
+      "delta": -3256
+     },
+     {
+      "date": "2026-12-10",
+      "value": 750995,
+      "delta": -2869
+     },
+     {
+      "date": "2026-12-11",
+      "value": 747294,
+      "delta": -3701
+     },
+     {
+      "date": "2026-12-12",
+      "value": 744374,
+      "delta": -2920
+     }
+    ],
+    "last_points": [
+     {
+      "week": 14,
+      "points": 0,
+      "ideal": false
+     },
+     {
+      "week": 13,
+      "points": 3,
+      "ideal": false
+     },
+     {
+      "week": 12,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 11,
+      "points": 1,
+      "ideal": false
+     },
+     {
+      "week": 10,
+      "points": 0,
+      "ideal": false
+     }
+    ]
+   }
+  ]
+ },
+ "activity": [
+  {
+   "id": "139792573",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Oyarzabal",
+   "amount": 53395962.0,
+   "created_at": "2026-12-12T09:32:55+01:00",
+   "date": "12/12 09:32",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Sergio Lopera_UVI"
+  },
+  {
+   "id": "139792323",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Vini Jr.",
+   "amount": 104718519.0,
+   "created_at": "2026-12-12T09:30:37+01:00",
+   "date": "12/12 09:30",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "139788419",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Tenaglia",
+   "amount": 18971715.0,
+   "created_at": "2026-12-12T08:55:21+01:00",
+   "date": "12/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "139788418",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Diego Rico",
+   "amount": 784034.0,
+   "created_at": "2026-12-12T08:55:21+01:00",
+   "date": "12/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "139788417",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Costa",
+   "amount": 1600000.0,
+   "created_at": "2026-12-12T08:55:21+01:00",
+   "date": "12/12 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "139377831",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Ceballos",
+   "amount": 5318214.0,
+   "created_at": "2026-12-11T08:57:41+01:00",
+   "date": "11/12 08:57",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "139377519",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Moi Gómez",
+   "amount": 8306727.0,
+   "created_at": "2026-12-11T08:55:05+01:00",
+   "date": "11/12 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "139377518",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Fornals",
+   "amount": 60000000.0,
+   "created_at": "2026-12-11T08:55:04+01:00",
+   "date": "11/12 08:55",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "139050608",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Gorrotxa",
+   "amount": 4193220.0,
+   "created_at": "2026-12-10T17:32:35+01:00",
+   "date": "10/12 17:32",
+   "user1": "Sergio Lopera_UVI",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "139047550",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Requena",
+   "amount": 1000000.0,
+   "created_at": "2026-12-10T17:28:23+01:00",
+   "date": "10/12 17:28",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Sergio Lopera_UVI"
+  },
+  {
+   "id": "139043182",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Peio Canales",
+   "amount": 7308537.0,
+   "created_at": "2026-12-10T17:21:51+01:00",
+   "date": "10/12 17:21",
+   "user1": "Floperneta",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "138929159",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "V. Rosier",
+   "amount": 4989017.0,
+   "created_at": "2026-12-10T14:47:46+01:00",
+   "date": "10/12 14:47",
+   "user1": "Samuel Castellanos",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "138855896",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Copete",
+   "amount": 9336926.0,
+   "created_at": "2026-12-10T12:41:31+01:00",
+   "date": "10/12 12:41",
+   "user1": "Floperneta",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "138852861",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Kike Salas",
+   "amount": 60826138.0,
+   "created_at": "2026-12-10T12:34:24+01:00",
+   "date": "10/12 12:34",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "138798060",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Ejuke",
+   "amount": 3588228.0,
+   "created_at": "2026-12-10T10:09:20+01:00",
+   "date": "10/12 10:09",
+   "user1": "Lecumberri FC",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "138787534",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Ibañez",
+   "amount": 18360613.0,
+   "created_at": "2026-12-10T09:31:55+01:00",
+   "date": "10/12 09:31",
+   "user1": "Samuel Castellanos",
+   "user2": "Lecumberri FC"
+  },
+  {
+   "id": "138784909",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Kang-In Lee",
+   "amount": 63905462.0,
+   "created_at": "2026-12-10T09:21:04+01:00",
+   "date": "10/12 09:21",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "138783579",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Nico Williams",
+   "amount": 108598255.0,
+   "created_at": "2026-12-10T09:15:32+01:00",
+   "date": "10/12 09:15",
+   "user1": "Floperneta",
+   "user2": "Sergio Lopera_UVI"
+  },
+  {
+   "id": "138782496",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Lemar",
+   "amount": 6207846.0,
+   "created_at": "2026-12-10T09:10:47+01:00",
+   "date": "10/12 09:10",
+   "user1": "Floperneta",
+   "user2": "Lecumberri FC"
+  },
+  {
+   "id": "138779098",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Guridi",
+   "amount": 1461572.0,
+   "created_at": "2026-12-10T08:55:26+01:00",
+   "date": "10/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "138779096",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Canales",
+   "amount": 15468425.0,
+   "created_at": "2026-12-10T08:55:26+01:00",
+   "date": "10/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "138779095",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Gavi",
+   "amount": 3800000.0,
+   "created_at": "2026-12-10T08:55:26+01:00",
+   "date": "10/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "138612345",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Thiago",
+   "amount": 5000000.0,
+   "created_at": "2026-12-09T21:55:59+01:00",
+   "date": "09/12 21:55",
+   "user1": "Don cipotedelaMancha",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "138599817",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Laporte",
+   "amount": 35053849.0,
+   "created_at": "2026-12-09T21:41:35+01:00",
+   "date": "09/12 21:41",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Don cipotedelaMancha"
+  },
+  {
+   "id": "138597448",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Julián Alvarez",
+   "amount": 106924912.0,
+   "created_at": "2026-12-09T21:38:40+01:00",
+   "date": "09/12 21:38",
+   "user1": "Samuel Castellanos",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "138596318",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Álex Baena",
+   "amount": 117321355.0,
+   "created_at": "2026-12-09T21:37:27+01:00",
+   "date": "09/12 21:37",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "138218921",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Bernardo Silva",
+   "amount": 25921202.0,
+   "created_at": "2026-12-09T09:02:13+01:00",
+   "date": "09/12 09:02",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "138218454",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Yeray",
+   "amount": 1874784.0,
+   "created_at": "2026-12-09T08:59:21+01:00",
+   "date": "09/12 08:59",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "138218110",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Rubén García",
+   "amount": 23000000.0,
+   "created_at": "2026-12-09T08:57:09+01:00",
+   "date": "09/12 08:57",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "138217876",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Revivo",
+   "amount": 15467222.0,
+   "created_at": "2026-12-09T08:55:38+01:00",
+   "date": "09/12 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "138217800",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Cuti Romero",
+   "amount": 37598900.0,
+   "created_at": "2026-12-09T08:55:10+01:00",
+   "date": "09/12 08:55",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "138217798",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Konaté",
+   "amount": 42300279.0,
+   "created_at": "2026-12-09T08:55:10+01:00",
+   "date": "09/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "138216491",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "V. Chust",
+   "amount": 8217751.0,
+   "created_at": "2026-12-09T08:47:10+01:00",
+   "date": "09/12 08:47",
+   "user1": "Real Cortijo F.C",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "138212702",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Q. Hartman",
+   "amount": 4751536.0,
+   "created_at": "2026-12-09T08:24:18+01:00",
+   "date": "09/12 08:24",
+   "user1": "Floperneta",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "137886364",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Gerard Martín",
+   "amount": 42475383.0,
+   "created_at": "2026-12-08T16:53:27+01:00",
+   "date": "08/12 16:53",
+   "user1": "La Cerdineta",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "137885718",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Olmo",
+   "amount": 52699513.0,
+   "created_at": "2026-12-08T16:52:12+01:00",
+   "date": "08/12 16:52",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "137885496",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Guedes",
+   "amount": 25796926.0,
+   "created_at": "2026-12-08T16:51:32+01:00",
+   "date": "08/12 16:51",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "137884223",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Belocian",
+   "amount": 1459842.0,
+   "created_at": "2026-12-08T16:49:05+01:00",
+   "date": "08/12 16:49",
+   "user1": "Lecumberri FC",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "137883920",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Oluwaseyi",
+   "amount": 1000000.0,
+   "created_at": "2026-12-08T16:48:21+01:00",
+   "date": "08/12 16:48",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "137732566",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Suazo",
+   "amount": 12041889.0,
+   "created_at": "2026-12-08T11:41:50+01:00",
+   "date": "08/12 11:41",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "137700336",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Ferran Jutglà",
+   "amount": 8097824.0,
+   "created_at": "2026-12-08T10:05:48+01:00",
+   "date": "08/12 10:05",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "137683784",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Ceballos",
+   "amount": 6000111.0,
+   "created_at": "2026-12-08T08:55:16+01:00",
+   "date": "08/12 08:55",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "137683783",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Freeman",
+   "amount": 13520041.0,
+   "created_at": "2026-12-08T08:55:16+01:00",
+   "date": "08/12 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "137683782",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Quagliata",
+   "amount": 3537487.0,
+   "created_at": "2026-12-08T08:55:16+01:00",
+   "date": "08/12 08:55",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "135027917",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Fer Niño",
+   "amount": 30660217.0,
+   "created_at": "2026-12-07T23:31:37+01:00",
+   "date": "07/12 23:31",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "134774789",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Moi Gómez",
+   "amount": 9237011.0,
+   "created_at": "2026-12-07T16:30:11+01:00",
+   "date": "07/12 16:30",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "134712696",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Pol Lozano",
+   "amount": 1000000.0,
+   "created_at": "2026-12-07T14:35:16+01:00",
+   "date": "07/12 14:35",
+   "user1": "La Cerdineta",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "134707398",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Pablo Ramón",
+   "amount": 2361388.0,
+   "created_at": "2026-12-07T14:24:50+01:00",
+   "date": "07/12 14:24",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "134706802",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Ángel Pérez",
+   "amount": 47437004.0,
+   "created_at": "2026-12-07T14:23:30+01:00",
+   "date": "07/12 14:23",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "134625240",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Y. Zabiri",
+   "amount": 95009709.0,
+   "created_at": "2026-12-07T10:29:47+01:00",
+   "date": "07/12 10:29",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "134605011",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Williot",
+   "amount": 2112111.0,
+   "created_at": "2026-12-07T08:55:08+01:00",
+   "date": "07/12 08:55",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "134593885",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "O. Sancet",
+   "amount": 22193873.0,
+   "created_at": "2026-12-07T07:02:47+01:00",
+   "date": "07/12 07:02",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "134529679",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Leo Román",
+   "amount": 15419623.0,
+   "created_at": "2026-12-06T23:33:51+01:00",
+   "date": "06/12 23:33",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "134128241",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Eric",
+   "amount": 42229800.0,
+   "created_at": "2026-12-06T08:55:12+01:00",
+   "date": "06/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "134104955",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Moscardo",
+   "amount": 920154.0,
+   "created_at": "2026-12-06T02:02:44+01:00",
+   "date": "06/12 02:02",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "133901231",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Lucas Boyé",
+   "amount": 31964896.0,
+   "created_at": "2026-12-05T16:54:49+01:00",
+   "date": "05/12 16:54",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133790826",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "El Hilali",
+   "amount": 36683612.0,
+   "created_at": "2026-12-05T10:38:26+01:00",
+   "date": "05/12 10:38",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "133789853",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Hinojo",
+   "amount": 1079216.0,
+   "created_at": "2026-12-05T10:32:09+01:00",
+   "date": "05/12 10:32",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133778168",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Cabrera",
+   "amount": 27710472.0,
+   "created_at": "2026-12-05T09:04:25+01:00",
+   "date": "05/12 09:04",
+   "user1": "Samuel Castellanos",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "133777197",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Grimaldo",
+   "amount": 112200000.0,
+   "created_at": "2026-12-05T08:55:15+01:00",
+   "date": "05/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133777196",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Bernardo Silva",
+   "amount": 29600000.0,
+   "created_at": "2026-12-05T08:55:15+01:00",
+   "date": "05/12 08:55",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "133672481",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Lucas Boyé",
+   "amount": 30658908.0,
+   "created_at": "2026-12-04T21:01:06+01:00",
+   "date": "04/12 21:01",
+   "user1": "Real Cortijo F.C",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "133404619",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Canales",
+   "amount": 13462755.0,
+   "created_at": "2026-12-04T08:55:57+01:00",
+   "date": "04/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "133404548",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Guedes",
+   "amount": 27486102.0,
+   "created_at": "2026-12-04T08:55:13+01:00",
+   "date": "04/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133404547",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Pathé I. Ciss",
+   "amount": 11875166.0,
+   "created_at": "2026-12-04T08:55:13+01:00",
+   "date": "04/12 08:55",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "133404546",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Vlachodimos",
+   "amount": 18451502.0,
+   "created_at": "2026-12-04T08:55:13+01:00",
+   "date": "04/12 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "133404545",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Bellingham",
+   "amount": 156235000.0,
+   "created_at": "2026-12-04T08:55:13+01:00",
+   "date": "04/12 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133404543",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Jorge Salinas",
+   "amount": 2217731.0,
+   "created_at": "2026-12-04T08:55:12+01:00",
+   "date": "04/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "133356196",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Bartra",
+   "amount": 50862115.0,
+   "created_at": "2026-12-03T23:26:47+01:00",
+   "date": "03/12 23:26",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "133001045",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "A. Rebbach",
+   "amount": 4000000.0,
+   "created_at": "2026-12-03T14:45:43+01:00",
+   "date": "03/12 14:45",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "132893146",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Pepe",
+   "amount": 23338038.0,
+   "created_at": "2026-12-03T10:15:02+01:00",
+   "date": "03/12 10:15",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "132869351",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Gayá",
+   "amount": 7125688.0,
+   "created_at": "2026-12-03T08:55:13+01:00",
+   "date": "03/12 08:55",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "132869345",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Cubarsí",
+   "amount": 52306822.0,
+   "created_at": "2026-12-03T08:55:12+01:00",
+   "date": "03/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "132869340",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Vini Jr.",
+   "amount": 107300000.0,
+   "created_at": "2026-12-03T08:55:10+01:00",
+   "date": "03/12 08:55",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "132676329",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Moncayola",
+   "amount": 9777965.0,
+   "created_at": "2026-12-02T20:59:31+01:00",
+   "date": "02/12 20:59",
+   "user1": "Don cipotedelaMancha",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "132676032",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Youssef",
+   "amount": 5000000.0,
+   "created_at": "2026-12-02T20:59:16+01:00",
+   "date": "02/12 20:59",
+   "user1": "Real Cortijo F.C",
+   "user2": "Don cipotedelaMancha"
+  },
+  {
+   "id": "132647942",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Niño",
+   "amount": 16035562.0,
+   "created_at": "2026-12-02T20:24:37+01:00",
+   "date": "02/12 20:24",
+   "user1": "Lecumberri FC",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "132646636",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Blanco",
+   "amount": 13000000.0,
+   "created_at": "2026-12-02T20:22:52+01:00",
+   "date": "02/12 20:22",
+   "user1": "Don cipotedelaMancha",
+   "user2": "Lecumberri FC"
+  },
+  {
+   "id": "132646372",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Satriano",
+   "amount": 23306101.0,
+   "created_at": "2026-12-02T20:22:25+01:00",
+   "date": "02/12 20:22",
+   "user1": "Don cipotedelaMancha",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "132637430",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Camavinga",
+   "amount": 7000000.0,
+   "created_at": "2026-12-02T20:11:16+01:00",
+   "date": "02/12 20:11",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Don cipotedelaMancha"
+  },
+  {
+   "id": "132401501",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "De Frutos",
+   "amount": 29156854.0,
+   "created_at": "2026-12-02T13:14:21+01:00",
+   "date": "02/12 13:14",
+   "user1": "Samuel Castellanos",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "132401403",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Kang-In Lee",
+   "amount": 61793996.0,
+   "created_at": "2026-12-02T13:14:11+01:00",
+   "date": "02/12 13:14",
+   "user1": "Samuel Castellanos",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "132372996",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Bartra",
+   "amount": 47017137.0,
+   "created_at": "2026-12-02T11:51:58+01:00",
+   "date": "02/12 11:51",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "132369968",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Boyomo",
+   "amount": 7111255.0,
+   "created_at": "2026-12-02T11:42:03+01:00",
+   "date": "02/12 11:42",
+   "user1": "La Cerdineta",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "132369572",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Félix Correia",
+   "amount": 29921786.0,
+   "created_at": "2026-12-02T11:40:40+01:00",
+   "date": "02/12 11:40",
+   "user1": "La Cerdineta",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "132369013",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Lamine Yamal",
+   "amount": 260000000.0,
+   "created_at": "2026-12-02T11:38:35+01:00",
+   "date": "02/12 11:38",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "132368813",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Mbappé",
+   "amount": 280553274.0,
+   "created_at": "2026-12-02T11:37:48+01:00",
+   "date": "02/12 11:37",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "132364755",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Lejeune",
+   "amount": 20129575.0,
+   "created_at": "2026-12-02T11:24:48+01:00",
+   "date": "02/12 11:24",
+   "user1": "Don cipotedelaMancha",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "132364684",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "C. Soler",
+   "amount": 46233780.0,
+   "created_at": "2026-12-02T11:24:31+01:00",
+   "date": "02/12 11:24",
+   "user1": "Don cipotedelaMancha",
+   "user2": null
+  },
+  {
+   "id": "132336325",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Cancelo",
+   "amount": 36817751.0,
+   "created_at": "2026-12-02T09:35:45+01:00",
+   "date": "02/12 09:35",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "132333661",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Mbappé",
+   "amount": 280553274.0,
+   "created_at": "2026-12-02T09:22:48+01:00",
+   "date": "02/12 09:22",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "132333565",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Raphinha",
+   "amount": 190982921.0,
+   "created_at": "2026-12-02T09:22:18+01:00",
+   "date": "02/12 09:22",
+   "user1": "Floperneta",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "132332672",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Isco",
+   "amount": 94930699.0,
+   "created_at": "2026-12-02T09:18:12+01:00",
+   "date": "02/12 09:18",
+   "user1": "Sergio Lopera_UVI",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "132332627",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Unai Lopez",
+   "amount": 40745822.0,
+   "created_at": "2026-12-02T09:17:58+01:00",
+   "date": "02/12 09:17",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "132329924",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Huijsen",
+   "amount": 72516057.0,
+   "created_at": "2026-12-02T09:04:28+01:00",
+   "date": "02/12 09:04",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "132311623",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Boselli",
+   "amount": 1000000.0,
+   "created_at": "2026-12-02T07:23:04+01:00",
+   "date": "02/12 07:23",
+   "user1": "Lecumberri FC",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "132017891",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Areso",
+   "amount": 1265653.0,
+   "created_at": "2026-12-01T17:46:21+01:00",
+   "date": "01/12 17:46",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "132016560",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "M. Loureiro",
+   "amount": 1703688.0,
+   "created_at": "2026-12-01T17:43:58+01:00",
+   "date": "01/12 17:43",
+   "user1": "Sergio Lopera_UVI",
+   "user2": "Lecumberri FC"
+  },
+  {
+   "id": "131826139",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "H. Rincón",
+   "amount": 3934500.0,
+   "created_at": "2026-12-01T11:09:13+01:00",
+   "date": "01/12 11:09",
+   "user1": "Samuel Castellanos",
+   "user2": "Los 11 de Riquelme"
+  },
+  {
+   "id": "131790798",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Huijsen",
+   "amount": 67649433.0,
+   "created_at": "2026-12-01T08:55:08+01:00",
+   "date": "01/12 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "128709270",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Pepelu",
+   "amount": 68620895.0,
+   "created_at": "2026-11-30T09:02:19+01:00",
+   "date": "30/11 09:02",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "128708569",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Marc Roca",
+   "amount": 50968048.0,
+   "created_at": "2026-11-30T08:58:01+01:00",
+   "date": "30/11 08:58",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "128708138",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "T. Martínez",
+   "amount": 5078000.0,
+   "created_at": "2026-11-30T08:55:06+01:00",
+   "date": "30/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "128426612",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Olasagasti",
+   "amount": 7175958.0,
+   "created_at": "2026-11-29T18:06:55+01:00",
+   "date": "29/11 18:06",
+   "user1": "Real Cortijo F.C",
+   "user2": "Sergio Lopera_UVI"
+  },
+  {
+   "id": "128254122",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Fran García",
+   "amount": 21469868.0,
+   "created_at": "2026-11-29T10:13:00+01:00",
+   "date": "29/11 10:13",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "128246020",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Isi",
+   "amount": 6031868.0,
+   "created_at": "2026-11-29T09:19:11+01:00",
+   "date": "29/11 09:19",
+   "user1": "Samuel Castellanos",
+   "user2": "Sergio Lopera_UVI"
+  },
+  {
+   "id": "128245767",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Y. Zabiri",
+   "amount": 75459110.0,
+   "created_at": "2026-11-29T09:17:01+01:00",
+   "date": "29/11 09:17",
+   "user1": "Los 11 de Riquelme",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "128245341",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Konaté",
+   "amount": 52841350.0,
+   "created_at": "2026-11-29T09:13:27+01:00",
+   "date": "29/11 09:13",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "128243430",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Barrios",
+   "amount": 50012844.0,
+   "created_at": "2026-11-29T08:56:36+01:00",
+   "date": "29/11 08:56",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "128243322",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Olmo",
+   "amount": 44680708.0,
+   "created_at": "2026-11-29T08:55:26+01:00",
+   "date": "29/11 08:55",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "128243317",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Berenguer",
+   "amount": 55362500.0,
+   "created_at": "2026-11-29T08:55:24+01:00",
+   "date": "29/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "128243309",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Pedrosa",
+   "amount": 2548214.0,
+   "created_at": "2026-11-29T08:55:21+01:00",
+   "date": "29/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "128148393",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Tchouaméni",
+   "amount": 39899676.0,
+   "created_at": "2026-11-28T22:03:35+01:00",
+   "date": "28/11 22:03",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "127884071",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Fran García",
+   "amount": 20193185.0,
+   "created_at": "2026-11-28T08:55:12+01:00",
+   "date": "28/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "127884070",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Unai Lopez",
+   "amount": 35569752.0,
+   "created_at": "2026-11-28T08:55:12+01:00",
+   "date": "28/11 08:55",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "127880459",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Iker Luque",
+   "amount": 1125252.0,
+   "created_at": "2026-11-28T08:13:28+01:00",
+   "date": "28/11 08:13",
+   "user1": "Floperneta",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "127497934",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "O. Sancet",
+   "amount": 20025000.0,
+   "created_at": "2026-11-27T08:55:22+01:00",
+   "date": "27/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "127497933",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Oyarzabal",
+   "amount": 51000000.0,
+   "created_at": "2026-11-27T08:55:22+01:00",
+   "date": "27/11 08:55",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "127497932",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Aimar",
+   "amount": 2250000.0,
+   "created_at": "2026-11-27T08:55:22+01:00",
+   "date": "27/11 08:55",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "127372586",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Emil Audero",
+   "amount": 4850000.0,
+   "created_at": "2026-11-26T20:56:29+01:00",
+   "date": "26/11 20:56",
+   "user1": "Floperneta",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "126936772",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "V. Rosier",
+   "amount": 1562300.0,
+   "created_at": "2026-11-26T08:55:18+01:00",
+   "date": "26/11 08:55",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "126936770",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Hinojo",
+   "amount": 1189768.0,
+   "created_at": "2026-11-26T08:55:18+01:00",
+   "date": "26/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "126688208",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "R. Brugué",
+   "amount": 8375720.0,
+   "created_at": "2026-11-25T20:03:02+01:00",
+   "date": "25/11 20:03",
+   "user1": "La Cerdineta",
+   "user2": null
+  },
+  {
+   "id": "126687411",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "El Hilali",
+   "amount": 35200886.0,
+   "created_at": "2026-11-25T20:02:16+01:00",
+   "date": "25/11 20:02",
+   "user1": "La Cerdineta",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "126655704",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Germán V.",
+   "amount": 24674724.0,
+   "created_at": "2026-11-25T19:15:10+01:00",
+   "date": "25/11 19:15",
+   "user1": "Sergio Lopera_UVI",
+   "user2": "La Cerdineta"
+  },
+  {
+   "id": "126655548",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Fermín",
+   "amount": 138178312.0,
+   "created_at": "2026-11-25T19:14:55+01:00",
+   "date": "25/11 19:14",
+   "user1": "Sergio Lopera_UVI",
+   "user2": null
+  },
+  {
+   "id": "126395065",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Aramburu",
+   "amount": 5401172.0,
+   "created_at": "2026-11-25T10:16:12+01:00",
+   "date": "25/11 10:16",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "126377008",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Barrios",
+   "amount": 46600011.0,
+   "created_at": "2026-11-25T08:55:19+01:00",
+   "date": "25/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "126377006",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Copete",
+   "amount": 1000011.0,
+   "created_at": "2026-11-25T08:55:19+01:00",
+   "date": "25/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "126377005",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Letacek",
+   "amount": 680953.0,
+   "created_at": "2026-11-25T08:55:19+01:00",
+   "date": "25/11 08:55",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "126279822",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "V. Chust",
+   "amount": 8217751.0,
+   "created_at": "2026-11-24T23:08:01+01:00",
+   "date": "24/11 23:08",
+   "user1": "Floperneta",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "126119516",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Sadiq",
+   "amount": 4000000.0,
+   "created_at": "2026-11-24T19:22:45+01:00",
+   "date": "24/11 19:22",
+   "user1": "Don cipotedelaMancha",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "126119001",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Oskarsson",
+   "amount": 8000000.0,
+   "created_at": "2026-11-24T19:22:02+01:00",
+   "date": "24/11 19:22",
+   "user1": "Don cipotedelaMancha",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "125869749",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Parrott",
+   "amount": 9646784.0,
+   "created_at": "2026-11-24T12:03:40+01:00",
+   "date": "24/11 12:03",
+   "user1": "Don cipotedelaMancha",
+   "user2": null
+  },
+  {
+   "id": "125856671",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Ratiu",
+   "amount": 17363700.0,
+   "created_at": "2026-11-24T11:27:54+01:00",
+   "date": "24/11 11:27",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "125855207",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Suazo",
+   "amount": 11306590.0,
+   "created_at": "2026-11-24T11:23:53+01:00",
+   "date": "24/11 11:23",
+   "user1": "Real Cortijo F.C",
+   "user2": "Samuel Castellanos"
+  },
+  {
+   "id": "125853207",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Bil Nsongo",
+   "amount": 15674181.0,
+   "created_at": "2026-11-24T11:18:16+01:00",
+   "date": "24/11 11:18",
+   "user1": "Real Cortijo F.C",
+   "user2": null
+  },
+  {
+   "id": "125814530",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Ilaix Moriba",
+   "amount": 26102413.0,
+   "created_at": "2026-11-24T08:58:09+01:00",
+   "date": "24/11 08:58",
+   "user1": "Los 11 de Riquelme",
+   "user2": null
+  },
+  {
+   "id": "125814023",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Sucic",
+   "amount": 51652966.0,
+   "created_at": "2026-11-24T08:56:00+01:00",
+   "date": "24/11 08:56",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "125814000",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Unai Lopez",
+   "amount": 36972798.0,
+   "created_at": "2026-11-24T08:55:53+01:00",
+   "date": "24/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "125813962",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Brian Fariñas",
+   "amount": 1035116.0,
+   "created_at": "2026-11-24T08:55:44+01:00",
+   "date": "24/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "125813899",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Redondo",
+   "amount": 5600000.0,
+   "created_at": "2026-11-24T08:55:26+01:00",
+   "date": "24/11 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "125813898",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Budimir",
+   "amount": 64123333.0,
+   "created_at": "2026-11-24T08:55:26+01:00",
+   "date": "24/11 08:55",
+   "user1": "Floperneta",
+   "user2": null
+  },
+  {
+   "id": "125813896",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Ibañez",
+   "amount": 18360613.0,
+   "created_at": "2026-11-24T08:55:25+01:00",
+   "date": "24/11 08:55",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "125813894",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Oluwaseyi",
+   "amount": 740042.0,
+   "created_at": "2026-11-24T08:55:24+01:00",
+   "date": "24/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "125813891",
+   "kind": "market_signing",
+   "title": "COMPRA AL SISTEMA",
+   "player": "Álex Baena",
+   "amount": 95300002.0,
+   "created_at": "2026-11-24T08:55:23+01:00",
+   "date": "24/11 08:55",
+   "user1": "Samuel Castellanos",
+   "user2": null
+  },
+  {
+   "id": "125792072",
+   "kind": "system_sale",
+   "title": "VENTA AL SISTEMA",
+   "player": "Hjulmand",
+   "amount": 15767823.0,
+   "created_at": "2026-11-24T07:22:32+01:00",
+   "date": "24/11 07:22",
+   "user1": "Lecumberri FC",
+   "user2": null
+  },
+  {
+   "id": "123122727",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Q. Hartman",
+   "amount": 4751536.0,
+   "created_at": "2026-11-23T23:04:29+01:00",
+   "date": "23/11 23:04",
+   "user1": "La Cerdineta",
+   "user2": "Floperneta"
+  },
+  {
+   "id": "123121867",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Belocian",
+   "amount": 1459842.0,
+   "created_at": "2026-11-23T23:03:38+01:00",
+   "date": "23/11 23:03",
+   "user1": "La Cerdineta",
+   "user2": "Real Cortijo F.C"
+  },
+  {
+   "id": "122717577",
+   "kind": "buyout",
+   "title": "CLAUSULAZO",
+   "player": "Sucic",
+   "amount": 47696455.0,
+   "created_at": "2026-11-23T10:52:22+01:00",
+   "date": "23/11 10:52",
+   "user1": "Samuel Castellanos",
+   "user2": "Real Cortijo F.C"
+  }
+ ],
+ "euro": {
+  "pot": 47,
+  "balances": [
+   {
+    "team_id": "37621299",
+    "team": "Sergio Lopera_UVI",
+    "amount": 10,
+    "weeks": [
+     {
+      "week": 2,
+      "points": 39.0,
+      "amount": 1
+     },
+     {
+      "week": 4,
+      "points": 39.0,
+      "amount": 1
+     },
+     {
+      "week": 5,
+      "points": 11.0,
+      "amount": 1
+     },
+     {
+      "week": 6,
+      "points": 46.0,
+      "amount": 1
+     },
+     {
+      "week": 7,
+      "points": 40.0,
+      "amount": 1
+     },
+     {
+      "week": 9,
+      "points": 43.0,
+      "amount": 1
+     },
+     {
+      "week": 10,
+      "points": 41.0,
+      "amount": 1
+     },
+     {
+      "week": 11,
+      "points": 31.0,
+      "amount": 1
+     },
+     {
+      "week": 12,
+      "points": 45.0,
+      "amount": 1
+     },
+     {
+      "week": 15,
+      "points": 43.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621655",
+    "team": "Los 11 de Riquelme",
+    "amount": 9,
+    "weeks": [
+     {
+      "week": 1,
+      "points": 34.0,
+      "amount": 1
+     },
+     {
+      "week": 2,
+      "points": 23.0,
+      "amount": 1
+     },
+     {
+      "week": 3,
+      "points": 41.0,
+      "amount": 1
+     },
+     {
+      "week": 4,
+      "points": 45.0,
+      "amount": 1
+     },
+     {
+      "week": 7,
+      "points": 35.0,
+      "amount": 1
+     },
+     {
+      "week": 8,
+      "points": 37.0,
+      "amount": 1
+     },
+     {
+      "week": 10,
+      "points": 31.0,
+      "amount": 1
+     },
+     {
+      "week": 14,
+      "points": 42.0,
+      "amount": 1
+     },
+     {
+      "week": 15,
+      "points": 43.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621293",
+    "team": "Lecumberri FC",
+    "amount": 8,
+    "weeks": [
+     {
+      "week": 3,
+      "points": 33.0,
+      "amount": 1
+     },
+     {
+      "week": 5,
+      "points": 50.0,
+      "amount": 1
+     },
+     {
+      "week": 6,
+      "points": 23.0,
+      "amount": 1
+     },
+     {
+      "week": 8,
+      "points": 31.0,
+      "amount": 1
+     },
+     {
+      "week": 11,
+      "points": 49.0,
+      "amount": 1
+     },
+     {
+      "week": 13,
+      "points": 44.0,
+      "amount": 1
+     },
+     {
+      "week": 14,
+      "points": 19.0,
+      "amount": 1
+     },
+     {
+      "week": 15,
+      "points": 18.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621687",
+    "team": "Don cipotedelaMancha",
+    "amount": 6,
+    "weeks": [
+     {
+      "week": 3,
+      "points": 41.0,
+      "amount": 1
+     },
+     {
+      "week": 4,
+      "points": 30.0,
+      "amount": 1
+     },
+     {
+      "week": 10,
+      "points": 37.0,
+      "amount": 1
+     },
+     {
+      "week": 12,
+      "points": 35.0,
+      "amount": 1
+     },
+     {
+      "week": 13,
+      "points": 48.0,
+      "amount": 1
+     },
+     {
+      "week": 14,
+      "points": 36.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621306",
+    "team": "Samuel Castellanos",
+    "amount": 5,
+    "weeks": [
+     {
+      "week": 1,
+      "points": 25.0,
+      "amount": 1
+     },
+     {
+      "week": 3,
+      "points": 39.0,
+      "amount": 1
+     },
+     {
+      "week": 9,
+      "points": 39.0,
+      "amount": 1
+     },
+     {
+      "week": 12,
+      "points": 52.0,
+      "amount": 1
+     },
+     {
+      "week": 13,
+      "points": 53.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621218",
+    "team": "Floperneta",
+    "amount": 4,
+    "weeks": [
+     {
+      "week": 1,
+      "points": 34.0,
+      "amount": 1
+     },
+     {
+      "week": 2,
+      "points": 41.0,
+      "amount": 1
+     },
+     {
+      "week": 5,
+      "points": 37.0,
+      "amount": 1
+     },
+     {
+      "week": 11,
+      "points": 35.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37621151",
+    "team": "La Cerdineta",
+    "amount": 3,
+    "weeks": [
+     {
+      "week": 7,
+      "points": 40.0,
+      "amount": 1
+     },
+     {
+      "week": 8,
+      "points": 40.0,
+      "amount": 1
+     },
+     {
+      "week": 9,
+      "points": 34.0,
+      "amount": 1
+     }
+    ]
+   },
+   {
+    "team_id": "37622426",
+    "team": "Real Cortijo F.C",
+    "amount": 2,
+    "weeks": [
+     {
+      "week": 6,
+      "points": 20.0,
+      "amount": 1
+     },
+     {
+      "week": 8,
+      "points": 40.0,
+      "amount": 1
+     }
+    ]
+   }
+  ],
+  "settled": [
+   {
+    "week": 1,
+    "cutoff": 34.0,
+    "payers": 3
+   },
+   {
+    "week": 2,
+    "cutoff": 41.0,
+    "payers": 3
+   },
+   {
+    "week": 3,
+    "cutoff": 41.0,
+    "payers": 4
+   },
+   {
+    "week": 4,
+    "cutoff": 45.0,
+    "payers": 3
+   },
+   {
+    "week": 5,
+    "cutoff": 50.0,
+    "payers": 3
+   },
+   {
+    "week": 6,
+    "cutoff": 46.0,
+    "payers": 3
+   },
+   {
+    "week": 7,
+    "cutoff": 40.0,
+    "payers": 3
+   },
+   {
+    "week": 8,
+    "cutoff": 40.0,
+    "payers": 4
+   },
+   {
+    "week": 9,
+    "cutoff": 43.0,
+    "payers": 3
+   },
+   {
+    "week": 10,
+    "cutoff": 41.0,
+    "payers": 3
+   },
+   {
+    "week": 11,
+    "cutoff": 49.0,
+    "payers": 3
+   },
+   {
+    "week": 12,
+    "cutoff": 52.0,
+    "payers": 3
+   },
+   {
+    "week": 13,
+    "cutoff": 53.0,
+    "payers": 3
+   },
+   {
+    "week": 14,
+    "cutoff": 42.0,
+    "payers": 3
+   },
+   {
+    "week": 15,
+    "cutoff": 43.0,
+    "payers": 3
+   }
+  ],
+  "provisional": {
+   "week": 16,
+   "cutoff": 8.0,
+   "payers": [
+    {
+     "team": "Floperneta",
+     "points": 2.0
+    },
+    {
+     "team": "La Cerdineta",
+     "points": 7.0
+    },
+    {
+     "team": "Don cipotedelaMancha",
+     "points": 8.0
+    }
+   ]
+  },
+  "pending": []
+ },
+ "matchdays": {
+  "active": [
+   16
+  ],
+  "finished": 3,
+  "total": 10,
+  "next_match": "2026-12-12T18:30:00+01:00",
+  "weeks": {
+   "1": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-08-15T19:30:00+02:00",
+    "next_match": null,
+    "last_match": "2026-08-27T21:00:00+02:00"
+   },
+   "2": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-08-20T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-08-24T21:30:00+02:00"
+   },
+   "3": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-08-28T19:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-08-31T21:30:00+02:00"
+   },
+   "4": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-09-04T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-09-07T21:30:00+02:00"
+   },
+   "5": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-09-11T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-09-14T21:00:00+02:00"
+   },
+   "6": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-09-03T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-10-21T20:00:00+02:00"
+   },
+   "7": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-09-18T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-09-20T21:00:00+02:00"
+   },
+   "8": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-10-09T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-12-09T20:00:00+01:00"
+   },
+   "9": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-10-16T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-10-19T21:00:00+02:00"
+   },
+   "10": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-10-23T21:00:00+02:00",
+    "next_match": null,
+    "last_match": "2026-10-26T21:00:00+01:00"
+   },
+   "11": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-10-30T21:00:00+01:00",
+    "next_match": null,
+    "last_match": "2026-11-02T21:00:00+01:00"
+   },
+   "12": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-11-06T21:00:00+01:00",
+    "next_match": null,
+    "last_match": "2026-11-08T21:00:00+01:00"
+   },
+   "13": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-11-20T21:00:00+01:00",
+    "next_match": null,
+    "last_match": "2026-11-23T21:00:00+01:00"
+   },
+   "14": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-11-27T21:00:00+01:00",
+    "next_match": null,
+    "last_match": "2026-11-30T21:00:00+01:00"
+   },
+   "15": {
+    "finished": 10,
+    "total": 10,
+    "first_match": "2026-12-04T21:00:00+01:00",
+    "next_match": null,
+    "last_match": "2026-12-07T21:00:00+01:00"
+   },
+   "16": {
+    "finished": 3,
+    "total": 10,
+    "first_match": "2026-12-11T21:00:00+01:00",
+    "next_match": "2026-12-12T18:30:00+01:00",
+    "last_match": "2026-12-14T21:00:00+01:00"
+   },
+   "17": {
+    "finished": 0,
+    "total": 10,
+    "first_match": "2026-12-19T14:00:00+01:00",
+    "next_match": "2026-12-19T14:00:00+01:00",
+    "last_match": "2026-12-21T21:00:00+01:00"
+   }
+  },
+  "next_week": {
+   "week": 17,
+   "starts_at": "2026-12-19T14:00:00+01:00"
+  }
+ }
+}
